@@ -17,6 +17,6 @@
   "push": {
     "vapid_public_key": "",
     "subscribe_endpoint": "",
-    "app_url": ""
+    "app_url": "https://ferreiraedmir-toboi.github.io/Puzzle/"
   }
 }
