@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-11-29T19:08:23-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 1,
+    "effective_week": 1,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.0,
+    "label": "Semana 1 • Nível 1",
+    "sudoku_clues": 40,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.5,
+    "crossword_rarity_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "f51aa85b6ab7ad40",
+    "clues": 40,
+    "target_clues": 40,
+    "grid": [
+      [
+        9,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        7,
+        3,
+        5,
+        2,
+        0,
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        0,
+        6,
+        9,
+        0,
+        1,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        3,
+        0,
+        5
+      ],
+      [
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        9
+      ],
+      [
+        3,
+        0,
+        2,
+        0,
+        9,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        2,
+        0,
+        9,
+        8,
+        0,
+        0
+      ],
+      [
+        2,
+        6,
+        0,
+        0,
+        1,
+        4,
+        7,
+        5,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        9,
+        6
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        8,
+        1,
+        4,
+        7,
+        3,
+        5,
+        6,
+        2
+      ],
+      [
+        4,
+        7,
+        3,
+        5,
+        2,
+        6,
+        9,
+        1,
+        8
+      ],
+      [
+        5,
+        2,
+        6,
+        9,
+        8,
+        1,
+        4,
+        3,
+        7
+      ],
+      [
+        6,
+        9,
+        8,
+        1,
+        4,
+        7,
+        3,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        7,
+        3,
+        5,
+        2,
+        6,
+        8,
+        9
+      ],
+      [
+        3,
+        5,
+        2,
+        6,
+        9,
+        8,
+        1,
+        7,
+        4
+      ],
+      [
+        7,
+        3,
+        5,
+        2,
+        6,
+        9,
+        8,
+        4,
+        1
+      ],
+      [
+        2,
+        6,
+        9,
+        8,
+        1,
+        4,
+        7,
+        5,
+        3
+      ],
+      [
+        8,
+        1,
+        4,
+        7,
+        3,
+        5,
+        2,
+        9,
+        6
+      ]
+    ],
+    "techniques": [
+      "naked_single"
+    ],
+    "max_technique": "naked_single",
+    "max_technique_label": "Único direto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "87ecf81dd97cdd0c",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "######G",
+      "###BOLA",
+      "#T#A##T",
+      "SORRISO",
+      "#R#C#O#",
+      "#R#ORLA",
+      "CEU####"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "BOLA",
+        "display": "Bola",
+        "rarity": 1,
+        "clue": "Objeto esférico usado em esportes",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "SORRISO",
+        "display": "Sorriso",
+        "rarity": 1,
+        "clue": "Expressão facial de alegria e simpatia",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 3,
+        "length": 4,
+        "answer": "ORLA",
+        "display": "Orla",
+        "rarity": 2,
+        "clue": "Beira de praia ou margem de cidade litorânea",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "CEU",
+        "display": "Céu",
+        "rarity": 1,
+        "clue": "Espaço azul visto acima de nós",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "GATO",
+        "display": "Gato",
+        "rarity": 1,
+        "clue": "Adora sonecas ao sol e ronronar",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 2,
+        "row": 1,
+        "col": 3,
+        "length": 5,
+        "answer": "BARCO",
+        "display": "Barco",
+        "rarity": 1,
+        "clue": "Desliza por rios, lagos e mares",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 3,
+        "row": 2,
+        "col": 1,
+        "length": 5,
+        "answer": "TORRE",
+        "display": "Torre",
+        "rarity": 1,
+        "clue": "Construção alta ou peça reta do xadrez",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 5,
+        "length": 3,
+        "answer": "SOL",
+        "display": "Sol",
+        "rarity": 1,
+        "clue": "Estrela que ilumina e aquece a Terra",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.38,
+      "avg_rarity": 1.12,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}

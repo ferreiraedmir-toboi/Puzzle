@@ -1,0 +1,75 @@
+name: Aviso Diário às 06:30 BRT (Web Push + Fallback)
+
+on:
+  schedule:
+    # 06:30 BRT (America/Sao_Paulo, UTC-3) = 09:30 UTC
+    # Atenção: o cron do GitHub Actions pode atrasar alguns minutos; o horário real é gravado em data/notify_log.json.
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Simular envio sem disparar notificações reais?'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+      always_fallback:
+        description: 'Enviar também Telegram/E-mail mesmo se o Web Push funcionar?'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+
+permissions:
+  contents: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependências de Web Push
+        run: pip install -r generator/requirements.txt
+
+      - name: Disparar notificação das 06:30 BRT (Push + Fallback Telegram/E-mail)
+        env:
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          PUSH_SUBSCRIPTIONS_JSON: ${{ secrets.PUSH_SUBSCRIPTIONS_JSON }}
+          APP_URL: ${{ secrets.APP_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM }}
+        run: |
+          FLAGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            FLAGS="$FLAGS --dry-run"
+          fi
+          if [ "${{ inputs.always_fallback }}" = "true" ]; then
+            FLAGS="$FLAGS --always-fallback"
+          fi
+          python3 -m generator.notify $FLAGS
+
+      - name: Registrar horário real de envio no repositório
+        if: inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/notify_log.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(notify): registrar envio diário ($(date -u +%Y-%m-%d))"
+            git push
+          fi

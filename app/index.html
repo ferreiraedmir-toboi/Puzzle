@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Puzzle Diário — Sudoku e Cruzadas</title>
+  <meta name="description" content="Sudoku e Palavras Cruzadas em português do Brasil novos todos os dias, 100% offline no iPhone." />
+
+  <!-- Meta tags otimizadas para iOS / Safari (16.4+) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Puzzle Diário" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Cabeçalho com safe-area superior -->
+    <header class="top-bar">
+      <div class="top-bar-row">
+        <div class="brand">
+          <img src="./icons/icon.svg" alt="" class="brand-icon" width="32" height="32" />
+          <div>
+            <h1 class="brand-title">Puzzle Diário</h1>
+            <p id="difficulty-badge" class="brand-sub" aria-live="polite">Carregando…</p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button id="btn-timer-pill" class="pill-btn" type="button" aria-label="Tempo decorrido no jogo atual">
+            <span aria-hidden="true">⏱</span>
+            <span id="timer-display">00:00</span>
+          </button>
+          <button id="btn-theme" class="icon-btn" type="button" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+            <span id="theme-icon" aria-hidden="true">◐</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="status-strip">
+        <span id="sync-status" class="status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="sync-status-text">Sincronizando…</span>
+        </span>
+        <span id="date-display" class="date-label"></span>
+      </div>
+    </header>
+
+    <!-- Banner compacto para instalar no Safari (quando não standalone) -->
+    <aside id="safari-install-banner" class="install-banner hidden" aria-label="Instalar no iPhone">
+      <div class="install-banner-text">
+        <strong>Instale no iPhone</strong> para jogar em tela cheia e ativar avisos às 06:30.
+      </div>
+      <button id="btn-open-onboarding" class="btn-small-primary" type="button">Como instalar</button>
+    </aside>
+
+    <!-- Área principal -->
+    <main id="main-content" class="main-content">
+      <!-- Aba: Sudoku -->
+      <section id="view-sudoku" class="view active" aria-label="Sudoku do dia">
+        <div class="game-meta-bar">
+          <span id="sudoku-meta" class="meta-chip">9×9 • Solução única</span>
+          <span id="sudoku-hints-chip" class="meta-chip">Dicas: 3/3</span>
+        </div>
+
+        <div id="sudoku-board" class="sudoku-board" role="grid" aria-label="Grade de Sudoku 9 por 9"></div>
+
+        <div class="action-bar" role="toolbar" aria-label="Controles do Sudoku">
+          <button id="sd-undo" class="tool-btn" type="button" aria-label="Desfazer">
+            <span class="tool-ico" aria-hidden="true">↶</span><span>Desfazer</span>
+          </button>
+          <button id="sd-redo" class="tool-btn" type="button" aria-label="Refazer">
+            <span class="tool-ico" aria-hidden="true">↷</span><span>Refazer</span>
+          </button>
+          <button id="sd-notes" class="tool-btn" type="button" aria-pressed="false" aria-label="Alternar modo notas">
+            <span class="tool-ico" aria-hidden="true">✎</span><span>Notas</span>
+          </button>
+          <button id="sd-check" class="tool-btn" type="button" aria-label="Verificar preenchimento">
+            <span class="tool-ico" aria-hidden="true">✓</span><span>Verificar</span>
+          </button>
+          <button id="sd-hint" class="tool-btn" type="button" aria-label="Usar uma dica">
+            <span class="tool-ico" aria-hidden="true">💡</span><span>Dica</span>
+          </button>
+          <button id="sd-clear" class="tool-btn" type="button" aria-label="Limpar célula ou jogo">
+            <span class="tool-ico" aria-hidden="true">⌫</span><span>Limpar</span>
+          </button>
+        </div>
+
+        <div id="sudoku-keypad" class="sudoku-keypad" role="group" aria-label="Teclado numérico do Sudoku"></div>
+      </section>
+
+      <!-- Aba: Palavras Cruzadas -->
+      <section id="view-crossword" class="view" aria-label="Palavras Cruzadas do dia">
+        <div class="cw-clue-bar" aria-live="polite">
+          <button id="cw-prev-clue" class="clue-nav-btn" type="button" aria-label="Dica anterior">◀</button>
+          <button id="cw-clue-banner" class="clue-text-btn" type="button" aria-label="Alternar direção da palavra selecionada">
+            <span id="cw-clue-code" class="clue-code">1H</span>
+            <span id="cw-clue-text" class="clue-text">Toque em uma casa para começar</span>
+          </button>
+          <button id="cw-next-clue" class="clue-nav-btn" type="button" aria-label="Próxima dica">▶</button>
+        </div>
+
+        <div class="cw-board-wrap">
+          <div id="crossword-board" class="crossword-board" role="grid" aria-label="Grade de Palavras Cruzadas"></div>
+        </div>
+
+        <div class="action-bar cw-tools" role="toolbar" aria-label="Controles das Palavras Cruzadas">
+          <button id="cw-clues-btn" class="tool-btn" type="button" aria-label="Ver todas as dicas">
+            <span class="tool-ico" aria-hidden="true">☰</span><span>Dicas</span>
+          </button>
+          <button id="cw-check" class="tool-btn" type="button" aria-label="Verificar letras">
+            <span class="tool-ico" aria-hidden="true">✓</span><span>Verificar</span>
+          </button>
+          <button id="cw-reveal-letter" class="tool-btn" type="button" aria-label="Revelar letra atual">
+            <span class="tool-ico" aria-hidden="true">A</span><span>Letra</span>
+          </button>
+          <button id="cw-reveal-word" class="tool-btn" type="button" aria-label="Revelar palavra atual">
+            <span class="tool-ico" aria-hidden="true">👁</span><span>Palavra</span>
+          </button>
+          <button id="cw-clear" class="tool-btn" type="button" aria-label="Limpar grade das cruzadas">
+            <span class="tool-ico" aria-hidden="true">↺</span><span>Limpar</span>
+          </button>
+        </div>
+
+        <div id="cw-keyboard" class="qwerty-keyboard" role="group" aria-label="Teclado de letras na tela"></div>
+      </section>
+
+      <!-- Aba: Histórico & Dias -->
+      <section id="view-history" class="view" aria-label="Histórico, sequência e dias offline">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-streak">0</span>
+            <span class="stat-label">Dias seguidos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-completed">0</span>
+            <span class="stat-label">Puzzles concluídos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-cached">0</span>
+            <span class="stat-label">Dias offline</span>
+          </div>
+        </div>
+
+        <div class="card-block">
+          <div class="card-header">
+            <h2>Próximos 7 dias (salvos offline)</h2>
+            <button id="btn-sync-now" class="btn-small" type="button">Atualizar</button>
+          </div>
+          <div id="upcoming-list" class="day-list"></div>
+        </div>
+
+        <div class="card-block">
+          <div class="card-header">
+            <h2>Histórico (últimos 14 dias)</h2>
+          </div>
+          <div id="history-list" class="day-list"></div>
+        </div>
+      </section>
+
+      <!-- Aba: Avisos & Ajustes -->
+      <section id="view-settings" class="view" aria-label="Avisos às 06:30 e ajustes">
+        <div class="card-block">
+          <h2>Aviso diário às 06:30 (iPhone)</h2>
+          <p class="card-desc">
+            Receba a notificação <strong>"🧩 Seus passatempos de hoje estão prontos"</strong> toda manhã (horário de Brasília) e abra o puzzle direto no toque.
+          </p>
+
+          <!-- Exibido APENAS em modo standalone (requisito iOS 16.4+) -->
+          <div id="push-standalone-panel" class="hidden">
+            <button id="btn-enable-push" class="btn-primary-full" type="button">
+              Ativar avisos às 06:30
+            </button>
+            <p id="push-status-msg" class="helper-text" aria-live="polite"></p>
+            <div id="push-subscription-box" class="sub-box hidden">
+              <p class="helper-text">
+                <strong>Modo sem backend (GitHub Actions):</strong> copie a assinatura abaixo e cole no Secret <code>PUSH_SUBSCRIPTIONS_JSON</code> do seu repositório.
+              </p>
+              <pre id="push-sub-json" class="code-box"></pre>
+              <button id="btn-copy-sub" class="btn-secondary-full" type="button">Copiar assinatura JSON</button>
+            </div>
+          </div>
+
+          <!-- Exibido quando aberto no Safari comum (não instalado) -->
+          <div id="push-safari-notice" class="notice-box hidden">
+            <p><strong>Requisito do iOS 16.4+:</strong> para ativar notificações Web Push no iPhone, instale primeiro o app pela Tela de Início:</p>
+            <ol class="steps-list">
+              <li>Toque em <strong>Compartilhar</strong> na barra inferior do Safari.</li>
+              <li>Escolha <strong>Adicionar à Tela de Início</strong>.</li>
+              <li>Abra o <strong>Puzzle Diário</strong> pelo ícone instalado e volte aqui.</li>
+            </ol>
+            <button id="btn-show-onboarding-2" class="btn-secondary-full" type="button">Ver passo a passo visual</button>
+          </div>
+        </div>
+
+        <div class="card-block">
+          <h2>Modo de Foco &amp; Limitações iOS</h2>
+          <ul class="info-list">
+            <li>Requer <strong>iOS 16.4 ou superior</strong> com o app aberto a partir da Tela de Início.</li>
+            <li>Se você usa <strong>Modo de Foco / Não Perturbe</strong> às 06:30, vá em <em>Ajustes &gt; Foco &gt; [seu foco] &gt; Apps &gt; Permitir Notificações</em> e adicione <strong>Puzzle Diário</strong>.</li>
+            <li>O cron do GitHub Actions pode variar alguns minutos após 06:30 BRT; se o Push falhar, o fallback configurado (Telegram/E-mail) entra em ação.</li>
+          </ul>
+        </div>
+
+        <div class="card-block">
+          <h2>Armazenamento Offline</h2>
+          <p id="storage-info" class="card-desc">Verificando persistência…</p>
+          <div class="btn-row">
+            <button id="btn-request-persist" class="btn-secondary" type="button">Proteger cache offline</button>
+            <button id="btn-force-sync" class="btn-secondary" type="button">Baixar 7 dias agora</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Barra de navegação inferior fixa com safe-area -->
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="nav-btn active" data-view="sudoku" type="button" aria-current="page">
+        <span class="nav-ico" aria-hidden="true">⊞</span>
+        <span class="nav-label">Sudoku</span>
+      </button>
+      <button class="nav-btn" data-view="crossword" type="button">
+        <span class="nav-ico" aria-hidden="true">▦</span>
+        <span class="nav-label">Cruzadas</span>
+      </button>
+      <button class="nav-btn" data-view="history" type="button">
+        <span class="nav-ico" aria-hidden="true">📅</span>
+        <span class="nav-label">Dias</span>
+      </button>
+      <button class="nav-btn" data-view="settings" type="button">
+        <span class="nav-ico" aria-hidden="true">🔔</span>
+        <span class="nav-label">06:30</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal: Onboarding de instalação no Safari (iPhone) -->
+  <div id="onboarding-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
+    <div class="modal-sheet">
+      <div class="modal-handle" aria-hidden="true"></div>
+      <h2 id="onboarding-title">Instale o Puzzle Diário no iPhone</h2>
+      <p class="modal-lead">Adicione à Tela de Início para jogar em tela cheia, 100% offline e receber o aviso às 06:30.</p>
+      <div class="ios-steps">
+        <div class="ios-step">
+          <div class="ios-step-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12" />
+              <path d="M8 7l4-4 4 4" />
+              <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" />
+            </svg>
+          </div>
+          <div>
+            <strong>1. Toque em Compartilhar</strong>
+            <p>O ícone de quadrado com seta para cima na barra inferior do Safari.</p>
+          </div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-badge" aria-hidden="true">＋</div>
+          <div>
+            <strong>2. Adicionar à Tela de Início</strong>
+            <p>Role as opções e toque em <em>"Adicionar à Tela de Início"</em>.</p>
+          </div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-badge" aria-hidden="true">✓</div>
+          <div>
+            <strong>3. Abra pelo ícone instalado</strong>
+            <p>Depois toque na aba <strong>06:30</strong> para ativar os avisos matinais.</p>
+          </div>
+        </div>
+      </div>
+      <button id="btn-close-onboarding" class="btn-primary-full" type="button">Entendi, jogar agora</button>
+    </div>
+  </div>
+
+  <!-- Modal: Lista completa de dicas das Palavras Cruzadas -->
+  <div id="clues-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="clues-modal-title">
+    <div class="modal-sheet modal-sheet-tall">
+      <div class="modal-header">
+        <h2 id="clues-modal-title">Dicas das Cruzadas</h2>
+        <button id="btn-close-clues" class="icon-btn" type="button" aria-label="Fechar dicas">✕</button>
+      </div>
+      <div class="clues-columns">
+        <div>
+          <h3>Horizontais</h3>
+          <ul id="clues-list-across" class="clues-list"></ul>
+        </div>
+        <div>
+          <h3>Verticais</h3>
+          <ul id="clues-list-down" class="clues-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de feedback rápido -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

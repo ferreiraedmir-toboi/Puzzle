@@ -1,0 +1,22 @@
+{
+  "app_name": "Puzzle Diário",
+  "start_date": "2026-11-29",
+  "timezone": "America/Sao_Paulo",
+  "notify_time_brt": "06:30",
+  "generate_time_brt": "05:30",
+  "days_ahead": 7,
+  "history_days": 14,
+  "difficulty": {
+    "weekly_growth_rate": 0.05,
+    "max_week_cap": 26,
+    "max_level": 10,
+    "sudoku_base_clues": 40,
+    "sudoku_clue_decay": 0.95,
+    "sudoku_min_clues": 24
+  },
+  "push": {
+    "vapid_public_key": "",
+    "subscribe_endpoint": "",
+    "app_url": ""
+  }
+}

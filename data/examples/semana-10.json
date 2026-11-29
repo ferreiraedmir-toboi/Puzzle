@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-31",
+  "generated_at": "2026-11-29T19:03:10-03:00",
+  "simulated_week": true,
+  "difficulty": {
+    "week": 10,
+    "effective_week": 10,
+    "capped": false,
+    "level": 3,
+    "max_level": 10,
+    "factor": 1.5513,
+    "label": "Semana 10 • Nível 3",
+    "sudoku_clues": 25,
+    "sudoku_min_technique": "naked_pair",
+    "sudoku_min_technique_rank": 3,
+    "crossword_grid_size": 9,
+    "crossword_target_words": 12,
+    "crossword_target_avg_len": 4.99,
+    "crossword_rarity_weights": [
+      0.648,
+      0.254,
+      0.098
+    ],
+    "crossword_clue_weights": [
+      0.569,
+      0.277,
+      0.154
+    ],
+    "sudoku_min_technique_label": "Par descoberto (Naked Pair)"
+  },
+  "sudoku": {
+    "hash": "9b6e70b9a506f067",
+    "clues": 25,
+    "target_clues": 25,
+    "grid": [
+      [
+        0,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        9,
+        3,
+        0,
+        5,
+        4,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        2,
+        3,
+        0,
+        0,
+        6,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        6,
+        2,
+        7,
+        5,
+        8,
+        9,
+        1,
+        4,
+        3
+      ],
+      [
+        4,
+        1,
+        3,
+        6,
+        7,
+        2,
+        9,
+        5,
+        8
+      ],
+      [
+        5,
+        9,
+        8,
+        4,
+        3,
+        1,
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        5,
+        1,
+        7,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      [
+        8,
+        6,
+        9,
+        3,
+        1,
+        5,
+        4,
+        7,
+        2
+      ],
+      [
+        7,
+        4,
+        2,
+        8,
+        9,
+        6,
+        5,
+        3,
+        1
+      ],
+      [
+        1,
+        8,
+        5,
+        2,
+        4,
+        3,
+        7,
+        9,
+        6
+      ],
+      [
+        9,
+        7,
+        6,
+        1,
+        5,
+        8,
+        3,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4,
+        9,
+        6,
+        7,
+        8,
+        1,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair",
+      "naked_pair"
+    ],
+    "max_technique": "naked_pair",
+    "max_technique_label": "Par descoberto (Naked Pair)",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "a38d2f88c5c238f7",
+    "rows": 9,
+    "cols": 9,
+    "grid": [
+      "##I#P###M",
+      "##PLANETA",
+      "ODE#C#L#P",
+      "###SINO#A",
+      "####E##S#",
+      "##JANELA#",
+      "#M##C##M#",
+      "#ACAI##B#",
+      "#O##AMBAR"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 4,
+        "row": 1,
+        "col": 2,
+        "length": 7,
+        "answer": "PLANETA",
+        "display": "Planeta",
+        "rarity": 1,
+        "clue": "Corpo celeste que orbita uma estrela",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "ODE",
+        "display": "Ode",
+        "rarity": 3,
+        "clue": "Hino literário de admiração",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 3,
+        "length": 4,
+        "answer": "SINO",
+        "display": "Sino",
+        "rarity": 1,
+        "clue": "Voz de bronze que anuncia as horas",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 9,
+        "row": 5,
+        "col": 2,
+        "length": 6,
+        "answer": "JANELA",
+        "display": "Janela",
+        "rarity": 1,
+        "clue": "Permite observar a rua de dentro de casa",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 11,
+        "row": 7,
+        "col": 1,
+        "length": 4,
+        "answer": "ACAI",
+        "display": "Açaí",
+        "rarity": 1,
+        "clue": "Tesouro escuro das várzeas do Norte",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 12,
+        "row": 8,
+        "col": 4,
+        "length": 5,
+        "answer": "AMBAR",
+        "display": "Âmbar",
+        "rarity": 3,
+        "clue": "Resina fóssil amarelada e translúcida",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "IPE",
+        "display": "Ipê",
+        "rarity": 2,
+        "clue": "Embeleza ruas e cerrados no inverno seco",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 9,
+        "answer": "PACIENCIA",
+        "display": "Paciência",
+        "rarity": 1,
+        "clue": "Capacidade de esperar com tranquilidade",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 8,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 6,
+        "length": 3,
+        "answer": "ELO",
+        "display": "Elo",
+        "rarity": 2,
+        "clue": "Cada argola de uma corrente",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 7,
+        "length": 5,
+        "answer": "SAMBA",
+        "display": "Samba",
+        "rarity": 1,
+        "clue": "Coração rítmico do Carnaval carioca",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 10,
+        "row": 6,
+        "col": 1,
+        "length": 3,
+        "answer": "MAO",
+        "display": "Mão",
+        "rarity": 1,
+        "clue": "Parte final do braço com cinco dedos",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 12,
+      "across_count": 6,
+      "down_count": 6,
+      "avg_word_length": 4.67,
+      "avg_rarity": 1.5,
+      "indirect_clue_ratio": 0.25
+    }
+  }
+}

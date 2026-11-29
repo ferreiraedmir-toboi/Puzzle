@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T19:03:10-03:00",
+  "simulated_week": true,
+  "difficulty": {
+    "week": 1,
+    "effective_week": 1,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.0,
+    "label": "Semana 1 • Nível 1",
+    "sudoku_clues": 40,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.5,
+    "crossword_rarity_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "fc5b87f558e78ad1",
+    "clues": 40,
+    "target_clues": 40,
+    "grid": [
+      [
+        0,
+        0,
+        8,
+        7,
+        3,
+        9,
+        0,
+        0,
+        2
+      ],
+      [
+        9,
+        3,
+        0,
+        1,
+        0,
+        2,
+        0,
+        8,
+        4
+      ],
+      [
+        2,
+        5,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        2,
+        5
+      ],
+      [
+        3,
+        0,
+        9,
+        2,
+        0,
+        5,
+        1,
+        0,
+        6
+      ],
+      [
+        5,
+        7,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        8
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        0,
+        8,
+        0,
+        5,
+        7
+      ],
+      [
+        8,
+        0,
+        0,
+        5,
+        9,
+        7,
+        2,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        4,
+        6,
+        8,
+        7,
+        3,
+        9,
+        5,
+        1,
+        2
+      ],
+      [
+        9,
+        3,
+        7,
+        1,
+        5,
+        2,
+        6,
+        8,
+        4
+      ],
+      [
+        2,
+        5,
+        1,
+        8,
+        6,
+        4,
+        3,
+        7,
+        9
+      ],
+      [
+        6,
+        1,
+        4,
+        9,
+        8,
+        3,
+        7,
+        2,
+        5
+      ],
+      [
+        3,
+        8,
+        9,
+        2,
+        7,
+        5,
+        1,
+        4,
+        6
+      ],
+      [
+        5,
+        7,
+        2,
+        4,
+        1,
+        6,
+        8,
+        9,
+        3
+      ],
+      [
+        7,
+        9,
+        5,
+        6,
+        2,
+        1,
+        4,
+        3,
+        8
+      ],
+      [
+        1,
+        2,
+        6,
+        3,
+        4,
+        8,
+        9,
+        5,
+        7
+      ],
+      [
+        8,
+        4,
+        3,
+        5,
+        9,
+        7,
+        2,
+        6,
+        1
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "cfc28690ed6382a2",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "#V#G###",
+      "DADO#C#",
+      "#L#ILHA",
+      "MESA#A#",
+      "A##B#V#",
+      "P#PAPEL",
+      "A######"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 3,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "DADO",
+        "display": "Dado",
+        "rarity": 1,
+        "clue": "Cubo numerado usado em jogos de sorte",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "ILHA",
+        "display": "Ilha",
+        "rarity": 1,
+        "clue": "Porção de terra cercada de água",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "MESA",
+        "display": "Mesa",
+        "rarity": 1,
+        "clue": "Móvel com tampo plano e pernas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 2,
+        "length": 5,
+        "answer": "PAPEL",
+        "display": "Papel",
+        "rarity": 1,
+        "clue": "Serve para escrever, desenhar ou dobrar",
+        "clue_style": "moderada"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "VALE",
+        "display": "Vale",
+        "rarity": 1,
+        "clue": "Depressão entre montanhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 6,
+        "answer": "GOIABA",
+        "display": "Goiaba",
+        "rarity": 1,
+        "clue": "Fruta aromática de polpa rosada ou branca",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 5,
+        "length": 5,
+        "answer": "CHAVE",
+        "display": "Chave",
+        "rarity": 1,
+        "clue": "Objeto metálico que abre fechaduras",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.5,
+      "avg_rarity": 1.0,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}

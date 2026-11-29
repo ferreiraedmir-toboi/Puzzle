@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T19:08:22-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 1,
+    "effective_week": 1,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.0,
+    "label": "Semana 1 • Nível 1",
+    "sudoku_clues": 40,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.5,
+    "crossword_rarity_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "a723c90dfae0dbd2",
+    "clues": 40,
+    "target_clues": 40,
+    "grid": [
+      [
+        0,
+        0,
+        0,
+        3,
+        4,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        5,
+        2,
+        6,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        4,
+        0,
+        8,
+        0,
+        2,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        8,
+        1,
+        7,
+        2
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        7,
+        2,
+        1,
+        6,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        7,
+        0,
+        6,
+        0,
+        9,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        6,
+        8,
+        9,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        9,
+        0,
+        7,
+        5,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        5,
+        6,
+        2,
+        3,
+        4,
+        9,
+        8,
+        1,
+        7
+      ],
+      [
+        1,
+        7,
+        8,
+        5,
+        2,
+        6,
+        4,
+        3,
+        9
+      ],
+      [
+        3,
+        9,
+        4,
+        1,
+        8,
+        7,
+        2,
+        5,
+        6
+      ],
+      [
+        6,
+        4,
+        5,
+        9,
+        3,
+        8,
+        1,
+        7,
+        2
+      ],
+      [
+        9,
+        8,
+        3,
+        7,
+        1,
+        2,
+        5,
+        6,
+        4
+      ],
+      [
+        7,
+        2,
+        1,
+        6,
+        5,
+        4,
+        3,
+        9,
+        8
+      ],
+      [
+        2,
+        5,
+        7,
+        4,
+        6,
+        3,
+        9,
+        8,
+        1
+      ],
+      [
+        4,
+        3,
+        6,
+        8,
+        9,
+        1,
+        7,
+        2,
+        5
+      ],
+      [
+        8,
+        1,
+        9,
+        2,
+        7,
+        5,
+        6,
+        4,
+        3
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "66415c4d2470a2ee",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "#C####M",
+      "CASCATA",
+      "#J#A##O",
+      "#U#C#B#",
+      "##FAROL",
+      "###U#L#",
+      "####SAL"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 3,
+        "row": 1,
+        "col": 0,
+        "length": 7,
+        "answer": "CASCATA",
+        "display": "Cascata",
+        "rarity": 2,
+        "clue": "Queda de água em degraus rochosos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 2,
+        "length": 5,
+        "answer": "FAROL",
+        "display": "Farol",
+        "rarity": 1,
+        "clue": "Torre luminosa que orienta navegantes",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 4,
+        "length": 3,
+        "answer": "SAL",
+        "display": "Sal",
+        "rarity": 1,
+        "clue": "Tempero branco retirado do mar ou de minas",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "CAJU",
+        "display": "Caju",
+        "rarity": 1,
+        "clue": "Fruto tropical típico do Nordeste com castanha",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 6,
+        "length": 3,
+        "answer": "MAO",
+        "display": "Mão",
+        "rarity": 1,
+        "clue": "Parte final do braço com cinco dedos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 3,
+        "length": 5,
+        "answer": "CACAU",
+        "display": "Cacau",
+        "rarity": 1,
+        "clue": "Fruto tropical de cujas sementes nasce o chocolate",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 5,
+        "length": 4,
+        "answer": "BOLA",
+        "display": "Bola",
+        "rarity": 1,
+        "clue": "Estrela principal do futebol",
+        "clue_style": "moderada"
+      }
+    ],
+    "stats": {
+      "word_count": 7,
+      "across_count": 3,
+      "down_count": 4,
+      "avg_word_length": 4.43,
+      "avg_rarity": 1.14,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}

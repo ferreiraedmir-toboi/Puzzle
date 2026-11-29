@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-11-29T19:08:23-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 1,
+    "effective_week": 1,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.0,
+    "label": "Semana 1 • Nível 1",
+    "sudoku_clues": 40,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.5,
+    "crossword_rarity_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "4b99bd108a9229c3",
+    "clues": 40,
+    "target_clues": 40,
+    "grid": [
+      [
+        0,
+        9,
+        5,
+        0,
+        6,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        2,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        6,
+        0,
+        9,
+        0,
+        3,
+        5,
+        4
+      ],
+      [
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        9
+      ],
+      [
+        9,
+        7,
+        8,
+        0,
+        4,
+        0,
+        6,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        9,
+        4,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        9,
+        3,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        7,
+        0,
+        9,
+        8,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        9,
+        5,
+        4,
+        6,
+        2,
+        7,
+        1,
+        8
+      ],
+      [
+        8,
+        1,
+        7,
+        9,
+        3,
+        5,
+        2,
+        4,
+        6
+      ],
+      [
+        6,
+        4,
+        2,
+        1,
+        8,
+        7,
+        5,
+        9,
+        3
+      ],
+      [
+        1,
+        2,
+        6,
+        7,
+        9,
+        8,
+        3,
+        5,
+        4
+      ],
+      [
+        4,
+        5,
+        3,
+        2,
+        1,
+        6,
+        8,
+        7,
+        9
+      ],
+      [
+        9,
+        7,
+        8,
+        5,
+        4,
+        3,
+        6,
+        2,
+        1
+      ],
+      [
+        7,
+        6,
+        1,
+        8,
+        5,
+        9,
+        4,
+        3,
+        2
+      ],
+      [
+        5,
+        8,
+        9,
+        3,
+        2,
+        4,
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4,
+        6,
+        7,
+        1,
+        9,
+        8,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "c24d024984bc11ca",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "POESIA#",
+      "#C#A###",
+      "CAJU#D#",
+      "A##D#I#",
+      "N#CACAU",
+      "T##D###",
+      "O#NEVE#"
+    ],
+    "numbers": [
+      [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 6,
+        "answer": "POESIA",
+        "display": "Poesia",
+        "rarity": 1,
+        "clue": "Transforma sentimentos em ritmo e metáfora",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "CAJU",
+        "display": "Caju",
+        "rarity": 1,
+        "clue": "Fruto tropical típico do Nordeste com castanha",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 2,
+        "length": 5,
+        "answer": "CACAU",
+        "display": "Cacau",
+        "rarity": 1,
+        "clue": "Fruto tropical de cujas sementes nasce o chocolate",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 2,
+        "length": 4,
+        "answer": "NEVE",
+        "display": "Neve",
+        "rarity": 1,
+        "clue": "Precipitação de cristais de gelo",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "OCA",
+        "display": "Oca",
+        "rarity": 2,
+        "clue": "Habitação tradicional indígena",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "SAUDADE",
+        "display": "Saudade",
+        "rarity": 1,
+        "clue": "Palavra emblemática da língua portuguesa",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "CANTO",
+        "display": "Canto",
+        "rarity": 1,
+        "clue": "Ato de cantar ou esquina de um ambiente",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 5,
+        "length": 3,
+        "answer": "DIA",
+        "display": "Dia",
+        "rarity": 1,
+        "clue": "Período de vinte e quatro horas",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.62,
+      "avg_rarity": 1.12,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
