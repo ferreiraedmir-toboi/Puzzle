@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-02T07:54:11-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 2,
+    "effective_week": 2,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.05,
+    "label": "Semana 2 • Nível 1",
+    "sudoku_clues": 38,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.54,
+    "crossword_rarity_weights": [
+      0.841,
+      0.159,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.838,
+      0.162,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "9b5f1e39d32e1b3f",
+    "clues": 38,
+    "target_clues": 38,
+    "grid": [
+      [
+        7,
+        0,
+        5,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        9,
+        7,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        8,
+        0,
+        7,
+        5,
+        0,
+        6,
+        2
+      ],
+      [
+        2,
+        6,
+        0,
+        1,
+        0,
+        9,
+        0,
+        5,
+        3
+      ],
+      [
+        3,
+        5,
+        0,
+        2,
+        4,
+        0,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        4,
+        1,
+        8,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        3,
+        0,
+        6
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        1,
+        5,
+        4,
+        6,
+        3,
+        9,
+        2,
+        8
+      ],
+      [
+        8,
+        2,
+        9,
+        7,
+        5,
+        1,
+        6,
+        3,
+        4
+      ],
+      [
+        4,
+        3,
+        6,
+        8,
+        9,
+        2,
+        5,
+        1,
+        7
+      ],
+      [
+        1,
+        9,
+        8,
+        3,
+        7,
+        5,
+        4,
+        6,
+        2
+      ],
+      [
+        2,
+        6,
+        4,
+        1,
+        8,
+        9,
+        7,
+        5,
+        3
+      ],
+      [
+        3,
+        5,
+        7,
+        2,
+        4,
+        6,
+        8,
+        9,
+        1
+      ],
+      [
+        5,
+        8,
+        1,
+        6,
+        3,
+        7,
+        2,
+        4,
+        9
+      ],
+      [
+        6,
+        7,
+        3,
+        9,
+        2,
+        4,
+        1,
+        8,
+        5
+      ],
+      [
+        9,
+        4,
+        2,
+        5,
+        1,
+        8,
+        3,
+        7,
+        6
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "311ff8b303282360",
+    "rows": 7,
+    "cols": 6,
+    "grid": [
+      "FORCA#",
+      "#N#I##",
+      "#C#D#L",
+      "SAPATO",
+      "E##D#B",
+      "D##ECO",
+      "ELO###"
+    ],
+    "numbers": [
+      [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 5,
+        "answer": "FORCA",
+        "display": "Força",
+        "rarity": 1,
+        "clue": "Capacidade física ou energia para agir",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 0,
+        "length": 6,
+        "answer": "SAPATO",
+        "display": "Sapato",
+        "rarity": 1,
+        "clue": "Vem sempre em par",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 3,
+        "length": 3,
+        "answer": "ECO",
+        "display": "Eco",
+        "rarity": 2,
+        "clue": "Repetição do som refletido",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "ELO",
+        "display": "Elo",
+        "rarity": 2,
+        "clue": "Cada argola de uma corrente",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "ONCA",
+        "display": "Onça",
+        "rarity": 1,
+        "clue": "Estampa a nota de cinquenta reais",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 6,
+        "answer": "CIDADE",
+        "display": "Cidade",
+        "rarity": 1,
+        "clue": "Grande área urbana com ruas e prédios",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 5,
+        "length": 4,
+        "answer": "LOBO",
+        "display": "Lobo",
+        "rarity": 1,
+        "clue": "Mamífero selvagem que vive em alcateias",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "SEDE",
+        "display": "Sede",
+        "rarity": 1,
+        "clue": "Vontade de beber água ou local principal",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.38,
+      "avg_rarity": 1.25,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
