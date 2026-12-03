@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-03T08:01:06-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 2,
+    "effective_week": 2,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.05,
+    "label": "Semana 2 • Nível 1",
+    "sudoku_clues": 38,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.54,
+    "crossword_rarity_weights": [
+      0.841,
+      0.159,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.838,
+      0.162,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "283423d72cb19c10",
+    "clues": 38,
+    "target_clues": 38,
+    "grid": [
+      [
+        3,
+        4,
+        0,
+        5,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        1,
+        8,
+        7,
+        0,
+        4,
+        3,
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        5,
+        7,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        8,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        2,
+        0,
+        5,
+        8,
+        1
+      ],
+      [
+        4,
+        0,
+        0,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        7,
+        0,
+        2,
+        9,
+        0,
+        0,
+        1,
+        5
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        4,
+        9,
+        5,
+        6,
+        2,
+        1,
+        7,
+        8
+      ],
+      [
+        1,
+        8,
+        7,
+        9,
+        4,
+        3,
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        6,
+        5,
+        7,
+        8,
+        1,
+        3,
+        9,
+        4
+      ],
+      [
+        9,
+        2,
+        6,
+        8,
+        1,
+        5,
+        7,
+        4,
+        3
+      ],
+      [
+        5,
+        1,
+        8,
+        4,
+        3,
+        7,
+        9,
+        6,
+        2
+      ],
+      [
+        7,
+        3,
+        4,
+        6,
+        2,
+        9,
+        5,
+        8,
+        1
+      ],
+      [
+        4,
+        9,
+        2,
+        1,
+        5,
+        6,
+        8,
+        3,
+        7
+      ],
+      [
+        6,
+        5,
+        1,
+        3,
+        7,
+        8,
+        4,
+        2,
+        9
+      ],
+      [
+        8,
+        7,
+        3,
+        2,
+        9,
+        4,
+        6,
+        1,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "1b61603de82410c1",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "PALMA#A",
+      "#L#U##S",
+      "#V#ROTA",
+      "BOLA#E#",
+      "###L#M#",
+      "###H#P#",
+      "#PLANO#"
+    ],
+    "numbers": [
+      [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        6,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 5,
+        "answer": "PALMA",
+        "display": "Palma",
+        "rarity": 1,
+        "clue": "Parte interna da mão ou folha de palmeira",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "ROTA",
+        "display": "Rota",
+        "rarity": 1,
+        "clue": "Caminho traçado para viagem ou navegação",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "BOLA",
+        "display": "Bola",
+        "rarity": 1,
+        "clue": "Estrela principal do futebol",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 8,
+        "row": 6,
+        "col": 1,
+        "length": 5,
+        "answer": "PLANO",
+        "display": "Plano",
+        "rarity": 1,
+        "clue": "Superfície lisa ou projeto organizado",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "ALVO",
+        "display": "Alvo",
+        "rarity": 1,
+        "clue": "Objetivo de um disparo ou sinônimo poético de branco",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "MURALHA",
+        "display": "Muralha",
+        "rarity": 2,
+        "clue": "Parede grande e espessa de proteção",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 3,
+        "answer": "ASA",
+        "display": "Asa",
+        "rarity": 1,
+        "clue": "Membro usado para voar",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 5,
+        "length": 5,
+        "answer": "TEMPO",
+        "display": "Tempo",
+        "rarity": 1,
+        "clue": "Sucessão de horas, dias e anos",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.62,
+      "avg_rarity": 1.12,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
