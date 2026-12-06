@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-06T06:19:30-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 2,
+    "effective_week": 2,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.05,
+    "label": "Semana 2 • Nível 1",
+    "sudoku_clues": 38,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.54,
+    "crossword_rarity_weights": [
+      0.841,
+      0.159,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.838,
+      0.162,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "f3e30c55085e8244",
+    "clues": 38,
+    "target_clues": 38,
+    "grid": [
+      [
+        4,
+        1,
+        5,
+        0,
+        0,
+        7,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        7,
+        6,
+        0,
+        0,
+        9,
+        5,
+        1,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        6,
+        8,
+        9,
+        4,
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        5,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2
+      ]
+    ],
+    "solution": [
+      [
+        4,
+        1,
+        5,
+        3,
+        6,
+        7,
+        2,
+        9,
+        8
+      ],
+      [
+        3,
+        7,
+        6,
+        8,
+        2,
+        9,
+        5,
+        1,
+        4
+      ],
+      [
+        8,
+        9,
+        2,
+        4,
+        5,
+        1,
+        6,
+        7,
+        3
+      ],
+      [
+        7,
+        6,
+        8,
+        9,
+        4,
+        2,
+        3,
+        5,
+        1
+      ],
+      [
+        9,
+        2,
+        4,
+        1,
+        3,
+        5,
+        8,
+        6,
+        7
+      ],
+      [
+        1,
+        5,
+        3,
+        7,
+        8,
+        6,
+        4,
+        2,
+        9
+      ],
+      [
+        2,
+        4,
+        1,
+        5,
+        7,
+        3,
+        9,
+        8,
+        6
+      ],
+      [
+        6,
+        8,
+        9,
+        2,
+        1,
+        4,
+        7,
+        3,
+        5
+      ],
+      [
+        5,
+        3,
+        7,
+        6,
+        9,
+        8,
+        1,
+        4,
+        2
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "0eacd59bb0234c42",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "#N#####",
+      "#E#MAPA",
+      "#V#E#U#",
+      "TECLADO",
+      "I####I#",
+      "N###IMA",
+      "ONCA###"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "TECLADO",
+        "display": "Teclado",
+        "rarity": 1,
+        "clue": "Conjunto de teclas para digitar ou tocar música",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 5,
+        "col": 4,
+        "length": 3,
+        "answer": "IMA",
+        "display": "Ímã",
+        "rarity": 2,
+        "clue": "Objeto capaz de atrair ferro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "ONCA",
+        "display": "Onça",
+        "rarity": 1,
+        "clue": "Estampa a nota de cinquenta reais",
+        "clue_style": "moderada"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "NEVE",
+        "display": "Neve",
+        "rarity": 1,
+        "clue": "Precipitação de cristais de gelo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 1,
+        "col": 3,
+        "length": 3,
+        "answer": "MEL",
+        "display": "Mel",
+        "rarity": 1,
+        "clue": "Substância doce produzida por abelhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 5,
+        "length": 5,
+        "answer": "PUDIM",
+        "display": "Pudim",
+        "rarity": 1,
+        "clue": "Sobremesa cremosa coberta de calda de caramelo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "TINO",
+        "display": "Tino",
+        "rarity": 2,
+        "clue": "Intuição prática para negócios",
+        "clue_style": "moderada"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.25,
+      "avg_rarity": 1.25,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
