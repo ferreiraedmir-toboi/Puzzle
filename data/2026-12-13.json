@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-07T06:51:00-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 3,
+    "effective_week": 3,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.1025,
+    "label": "Semana 3 • Nível 1",
+    "sudoku_clues": 36,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.59,
+    "crossword_rarity_weights": [
+      0.831,
+      0.169,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.826,
+      0.174,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "227a2369296dcdb6",
+    "clues": 36,
+    "target_clues": 36,
+    "grid": [
+      [
+        5,
+        0,
+        3,
+        0,
+        2,
+        9,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5
+      ],
+      [
+        6,
+        8,
+        0,
+        0,
+        9,
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        9,
+        4,
+        7,
+        5,
+        0,
+        3,
+        8,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        5,
+        0,
+        6,
+        0,
+        0,
+        7,
+        9
+      ],
+      [
+        8,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        9,
+        8,
+        0,
+        5,
+        0,
+        4
+      ]
+    ],
+    "solution": [
+      [
+        5,
+        6,
+        3,
+        8,
+        2,
+        9,
+        1,
+        4,
+        7
+      ],
+      [
+        7,
+        1,
+        4,
+        3,
+        5,
+        6,
+        9,
+        8,
+        2
+      ],
+      [
+        2,
+        9,
+        8,
+        4,
+        7,
+        1,
+        6,
+        3,
+        5
+      ],
+      [
+        6,
+        8,
+        2,
+        7,
+        9,
+        4,
+        3,
+        5,
+        1
+      ],
+      [
+        9,
+        4,
+        7,
+        5,
+        1,
+        3,
+        8,
+        2,
+        6
+      ],
+      [
+        1,
+        3,
+        5,
+        2,
+        6,
+        8,
+        4,
+        7,
+        9
+      ],
+      [
+        8,
+        7,
+        9,
+        1,
+        4,
+        5,
+        2,
+        6,
+        3
+      ],
+      [
+        4,
+        5,
+        1,
+        6,
+        3,
+        2,
+        7,
+        9,
+        8
+      ],
+      [
+        3,
+        2,
+        6,
+        9,
+        8,
+        7,
+        5,
+        1,
+        4
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "912e7c8a978deb48",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "#R#FLOR",
+      "#E#A##O",
+      "#COR##D",
+      "#E#ORLA",
+      "#I#F#U#",
+      "#T#A#A#",
+      "GAS####"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "FLOR",
+        "display": "Flor",
+        "rarity": 1,
+        "clue": "Parte colorida e perfumada das plantas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 1,
+        "length": 3,
+        "answer": "COR",
+        "display": "Cor",
+        "rarity": 1,
+        "clue": "Vermelho, azul e amarelo são exemplos",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 3,
+        "length": 4,
+        "answer": "ORLA",
+        "display": "Orla",
+        "rarity": 2,
+        "clue": "Beira de praia ou margem de cidade litorânea",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "GAS",
+        "display": "Gás",
+        "rarity": 1,
+        "clue": "Estado da matéria sem forma fixa",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 7,
+        "answer": "RECEITA",
+        "display": "Receita",
+        "rarity": 1,
+        "clue": "Lista ingredientes e modo de fazer",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 6,
+        "answer": "FAROFA",
+        "display": "Farofa",
+        "rarity": 1,
+        "clue": "Acompanhamento crocante feito de farinha tostada",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "RODA",
+        "display": "Roda",
+        "rarity": 1,
+        "clue": "Peça circular que gira sobre um eixo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 5,
+        "length": 3,
+        "answer": "LUA",
+        "display": "Lua",
+        "rarity": 1,
+        "clue": "Satélite natural da Terra",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.25,
+      "avg_rarity": 1.12,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
