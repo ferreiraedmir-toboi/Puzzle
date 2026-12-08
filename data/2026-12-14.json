@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-08T06:42:25-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 3,
+    "effective_week": 3,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.1025,
+    "label": "Semana 3 • Nível 1",
+    "sudoku_clues": 36,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.59,
+    "crossword_rarity_weights": [
+      0.831,
+      0.169,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.826,
+      0.174,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "a01f1ee06e23192c",
+    "clues": 36,
+    "target_clues": 36,
+    "grid": [
+      [
+        8,
+        0,
+        3,
+        2,
+        0,
+        9,
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        2,
+        9,
+        0,
+        5,
+        7,
+        0,
+        0,
+        3
+      ],
+      [
+        5,
+        0,
+        7,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        9,
+        0,
+        6,
+        0,
+        7,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        9,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        0,
+        8,
+        9,
+        0,
+        7,
+        6,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        6,
+        0,
+        1,
+        3,
+        0,
+        4
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        4,
+        3,
+        2,
+        6,
+        9,
+        5,
+        1,
+        7
+      ],
+      [
+        6,
+        2,
+        9,
+        1,
+        5,
+        7,
+        8,
+        4,
+        3
+      ],
+      [
+        5,
+        1,
+        7,
+        4,
+        8,
+        3,
+        6,
+        2,
+        9
+      ],
+      [
+        1,
+        9,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        3,
+        8,
+        9,
+        1,
+        6,
+        4,
+        7,
+        5
+      ],
+      [
+        4,
+        7,
+        5,
+        3,
+        2,
+        8,
+        1,
+        9,
+        6
+      ],
+      [
+        7,
+        6,
+        1,
+        5,
+        3,
+        4,
+        9,
+        8,
+        2
+      ],
+      [
+        3,
+        5,
+        4,
+        8,
+        9,
+        2,
+        7,
+        6,
+        1
+      ],
+      [
+        9,
+        8,
+        2,
+        6,
+        7,
+        1,
+        3,
+        5,
+        4
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "71ffe17a53439ba8",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "COPO##M",
+      "O#####I",
+      "M#P###N",
+      "ENERGIA",
+      "T#D#A##",
+      "A#R#TOM",
+      "#SAPO##"
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "COPO",
+        "display": "Copo",
+        "rarity": 1,
+        "clue": "Comum em vidro ou cristal",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 4,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "ENERGIA",
+        "display": "Energia",
+        "rarity": 1,
+        "clue": "Capacidade de realizar trabalho ou produzir calor",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 4,
+        "length": 3,
+        "answer": "TOM",
+        "display": "Tom",
+        "rarity": 2,
+        "clue": "Define a escala de uma melodia",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 1,
+        "length": 4,
+        "answer": "SAPO",
+        "display": "Sapo",
+        "rarity": 1,
+        "clue": "Anfíbio de pele rugosa que salta",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 6,
+        "answer": "COMETA",
+        "display": "Cometa",
+        "rarity": 2,
+        "clue": "Corpo celeste de gelo e poeira com cauda luminosa",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "MINA",
+        "display": "Mina",
+        "rarity": 2,
+        "clue": "Local de extração de minérios",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 2,
+        "col": 2,
+        "length": 5,
+        "answer": "PEDRA",
+        "display": "Pedra",
+        "rarity": 1,
+        "clue": "Fragmento sólido de rocha",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "GATO",
+        "display": "Gato",
+        "rarity": 1,
+        "clue": "Felino doméstico que mia",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.62,
+      "avg_rarity": 1.38,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
