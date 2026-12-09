@@ -259,5 +259,34 @@
       "detail": "Credenciais SMTP não configuradas."
     },
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "week": 2,
+    "level": 1,
+    "scheduled_brt": "06:30",
+    "actual_sent_brt": "2026-12-09T08:12:16-03:00",
+    "actual_time_hhmm": "08:12",
+    "cron_delay_minutes": 102.3,
+    "web_push": {
+      "attempted": 0,
+      "sent": 0,
+      "failed": 0,
+      "errors": [
+        "Nenhuma assinatura Web Push configurada em PUSH_SUBSCRIPTIONS_JSON."
+      ]
+    },
+    "fallback_triggered": true,
+    "telegram": {
+      "configured": false,
+      "sent": false,
+      "detail": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID ausentes."
+    },
+    "email": {
+      "configured": false,
+      "sent": false,
+      "detail": "Credenciais SMTP não configuradas."
+    },
+    "dry_run": false
   }
 ]
