@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:42:25-03:00",
+  "generated_at": "2026-12-09T07:18:13-03:00",
   "timezone": "America/Sao_Paulo",
-  "today": "2026-12-08",
+  "today": "2026-12-09",
   "start_date": "2026-11-29",
   "notify_time_brt": "06:30",
   "days_ahead": 7,
@@ -13,20 +13,6 @@
     "app_url": "https://ferreiraedmir-toboi.github.io/Puzzle/"
   },
   "upcoming": [
-    {
-      "date": "2026-12-08",
-      "file": "data/2026-12-08.json",
-      "week": 2,
-      "level": 1,
-      "label": "Semana 2 • Nível 1",
-      "factor": 1.05,
-      "sudoku_clues": 38,
-      "sudoku_technique": "Único oculto",
-      "crossword_size": "7x6",
-      "crossword_words": 8,
-      "sudoku_hash": "9b5f1e39d32e1b3f",
-      "crossword_hash": "311ff8b303282360"
-    },
     {
       "date": "2026-12-09",
       "file": "data/2026-12-09.json",
@@ -110,9 +96,37 @@
       "crossword_words": 8,
       "sudoku_hash": "a01f1ee06e23192c",
       "crossword_hash": "71ffe17a53439ba8"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "data/2026-12-15.json",
+      "week": 3,
+      "level": 1,
+      "label": "Semana 3 • Nível 1",
+      "factor": 1.1025,
+      "sudoku_clues": 36,
+      "sudoku_technique": "Único oculto",
+      "crossword_size": "7x7",
+      "crossword_words": 8,
+      "sudoku_hash": "9d6affc7213d6fcd",
+      "crossword_hash": "28c9ac1cb4f5e4cd"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-08",
+      "file": "data/2026-12-08.json",
+      "week": 2,
+      "level": 1,
+      "label": "Semana 2 • Nível 1",
+      "factor": 1.05,
+      "sudoku_clues": 38,
+      "sudoku_technique": "Único oculto",
+      "crossword_size": "7x6",
+      "crossword_words": 8,
+      "sudoku_hash": "9b5f1e39d32e1b3f",
+      "crossword_hash": "311ff8b303282360"
+    },
     {
       "date": "2026-12-07",
       "file": "data/2026-12-07.json",
