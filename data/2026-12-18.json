@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-12T06:52:20-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 3,
+    "effective_week": 3,
+    "capped": false,
+    "level": 1,
+    "max_level": 10,
+    "factor": 1.1025,
+    "label": "Semana 3 • Nível 1",
+    "sudoku_clues": 36,
+    "sudoku_min_technique": "hidden_single",
+    "sudoku_min_technique_rank": 1,
+    "crossword_grid_size": 7,
+    "crossword_target_words": 8,
+    "crossword_target_avg_len": 4.59,
+    "crossword_rarity_weights": [
+      0.831,
+      0.169,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.826,
+      0.174,
+      0.0
+    ],
+    "sudoku_min_technique_label": "Único oculto"
+  },
+  "sudoku": {
+    "hash": "1bcc9714f681da32",
+    "clues": 36,
+    "target_clues": 36,
+    "grid": [
+      [
+        8,
+        6,
+        9,
+        0,
+        7,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        4,
+        3,
+        6,
+        9,
+        8
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        3,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        9,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        1,
+        9,
+        7,
+        5,
+        2,
+        4,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        5,
+        4,
+        2
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        6,
+        9,
+        1,
+        7,
+        5,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        2,
+        3,
+        6,
+        8,
+        9,
+        1,
+        5,
+        7
+      ],
+      [
+        7,
+        1,
+        5,
+        2,
+        4,
+        3,
+        6,
+        9,
+        8
+      ],
+      [
+        5,
+        7,
+        2,
+        4,
+        3,
+        6,
+        8,
+        1,
+        9
+      ],
+      [
+        9,
+        8,
+        1,
+        7,
+        5,
+        2,
+        4,
+        6,
+        3
+      ],
+      [
+        3,
+        4,
+        6,
+        8,
+        9,
+        1,
+        7,
+        2,
+        5
+      ],
+      [
+        1,
+        9,
+        7,
+        5,
+        2,
+        4,
+        3,
+        8,
+        6
+      ],
+      [
+        2,
+        5,
+        4,
+        3,
+        6,
+        8,
+        9,
+        7,
+        1
+      ],
+      [
+        6,
+        3,
+        8,
+        9,
+        1,
+        7,
+        5,
+        4,
+        2
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single"
+    ],
+    "max_technique": "hidden_single",
+    "max_technique_label": "Único oculto",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "c3e7cf4fd93309ea",
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      "##V#IMA",
+      "#FIM#A#",
+      "##T##P#",
+      "#BOSSA#",
+      "##R#E#D",
+      "##I#T#I",
+      "GUARANA"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "IMA",
+        "display": "Ímã",
+        "rarity": 2,
+        "clue": "Objeto capaz de atrair ferro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 1,
+        "length": 3,
+        "answer": "FIM",
+        "display": "Fim",
+        "rarity": 1,
+        "clue": "Término ou conclusão de algo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 1,
+        "length": 5,
+        "answer": "BOSSA",
+        "display": "Bossa",
+        "rarity": 2,
+        "clue": "Estilo musical brasileiro suave e sofisticado",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 6,
+        "col": 0,
+        "length": 7,
+        "answer": "GUARANA",
+        "display": "Guaraná",
+        "rarity": 1,
+        "clue": "Famoso pelas sementes que lembram olhos",
+        "clue_style": "moderada"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 7,
+        "answer": "VITORIA",
+        "display": "Vitória",
+        "rarity": 1,
+        "clue": "Resultado favorável em disputa ou conquista",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "SETA",
+        "display": "Seta",
+        "rarity": 1,
+        "clue": "Sinal gráfico que indica direção",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 4,
+        "col": 6,
+        "length": 3,
+        "answer": "DIA",
+        "display": "Dia",
+        "rarity": 1,
+        "clue": "Período de vinte e quatro horas",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 8,
+      "across_count": 4,
+      "down_count": 4,
+      "avg_word_length": 4.5,
+      "avg_rarity": 1.25,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
