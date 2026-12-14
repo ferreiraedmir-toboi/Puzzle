@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T06:59:09-03:00",
+  "generated_at": "2026-12-14T07:35:52-03:00",
   "timezone": "America/Sao_Paulo",
-  "today": "2026-12-13",
+  "today": "2026-12-14",
   "start_date": "2026-11-29",
   "notify_time_brt": "06:30",
   "days_ahead": 7,
@@ -13,20 +13,6 @@
     "app_url": "https://ferreiraedmir-toboi.github.io/Puzzle/"
   },
   "upcoming": [
-    {
-      "date": "2026-12-13",
-      "file": "data/2026-12-13.json",
-      "week": 3,
-      "level": 1,
-      "label": "Semana 3 • Nível 1",
-      "factor": 1.1025,
-      "sudoku_clues": 36,
-      "sudoku_technique": "Único oculto",
-      "crossword_size": "7x7",
-      "crossword_words": 8,
-      "sudoku_hash": "227a2369296dcdb6",
-      "crossword_hash": "912e7c8a978deb48"
-    },
     {
       "date": "2026-12-14",
       "file": "data/2026-12-14.json",
@@ -110,9 +96,37 @@
       "crossword_words": 8,
       "sudoku_hash": "0bb9527de7f8249e",
       "crossword_hash": "73e8d56a488d20b9"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "data/2026-12-20.json",
+      "week": 4,
+      "level": 2,
+      "label": "Semana 4 • Nível 2",
+      "factor": 1.1576,
+      "sudoku_clues": 34,
+      "sudoku_technique": "Cadeia avançada",
+      "crossword_size": "8x8",
+      "crossword_words": 10,
+      "sudoku_hash": "9e0bd63edef79be8",
+      "crossword_hash": "446ed16bc26b2de3"
     }
   ],
   "history": [
+    {
+      "date": "2026-12-13",
+      "file": "data/2026-12-13.json",
+      "week": 3,
+      "level": 1,
+      "label": "Semana 3 • Nível 1",
+      "factor": 1.1025,
+      "sudoku_clues": 36,
+      "sudoku_technique": "Único oculto",
+      "crossword_size": "7x7",
+      "crossword_words": 8,
+      "sudoku_hash": "227a2369296dcdb6",
+      "crossword_hash": "912e7c8a978deb48"
+    },
     {
       "date": "2026-12-12",
       "file": "data/2026-12-12.json",
@@ -294,20 +308,6 @@
       "crossword_words": 7,
       "sudoku_hash": "a723c90dfae0dbd2",
       "crossword_hash": "66415c4d2470a2ee"
-    },
-    {
-      "date": "2026-11-29",
-      "file": "data/2026-11-29.json",
-      "week": 1,
-      "level": 1,
-      "label": "Semana 1 • Nível 1",
-      "factor": 1.0,
-      "sudoku_clues": 40,
-      "sudoku_technique": "Único direto",
-      "crossword_size": "7x7",
-      "crossword_words": 8,
-      "sudoku_hash": "7c881f00da53d970",
-      "crossword_hash": "c6a8e1e9ef7cd2cf"
     }
   ]
 }
