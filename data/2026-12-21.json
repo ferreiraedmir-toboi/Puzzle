@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-15T07:18:41-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 4,
+    "effective_week": 4,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.1576,
+    "label": "Semana 4 • Nível 2",
+    "sudoku_clues": 34,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.64,
+    "crossword_rarity_weights": [
+      0.82,
+      0.18,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.8,
+      0.186,
+      0.014
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "63f9e7257b5a0f3e",
+    "clues": 34,
+    "target_clues": 34,
+    "grid": [
+      [
+        9,
+        6,
+        0,
+        5,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        1,
+        0,
+        9,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        7,
+        8
+      ],
+      [
+        4,
+        7,
+        0,
+        1,
+        3,
+        6,
+        5,
+        0,
+        9
+      ],
+      [
+        5,
+        0,
+        9,
+        7,
+        8,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        8,
+        0,
+        0,
+        2,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        7,
+        9,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        6,
+        2,
+        5,
+        7,
+        8,
+        3,
+        4,
+        1
+      ],
+      [
+        8,
+        5,
+        7,
+        4,
+        1,
+        3,
+        9,
+        6,
+        2
+      ],
+      [
+        3,
+        4,
+        1,
+        6,
+        2,
+        9,
+        8,
+        5,
+        7
+      ],
+      [
+        6,
+        1,
+        3,
+        2,
+        9,
+        5,
+        4,
+        7,
+        8
+      ],
+      [
+        4,
+        7,
+        8,
+        1,
+        3,
+        6,
+        5,
+        2,
+        9
+      ],
+      [
+        5,
+        2,
+        9,
+        7,
+        8,
+        4,
+        6,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        6,
+        9,
+        5,
+        7,
+        1,
+        8,
+        4
+      ],
+      [
+        7,
+        9,
+        5,
+        8,
+        4,
+        1,
+        2,
+        3,
+        6
+      ],
+      [
+        1,
+        8,
+        4,
+        3,
+        6,
+        2,
+        7,
+        9,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair",
+      "advanced_chain"
+    ],
+    "max_technique": "advanced_chain",
+    "max_technique_label": "Cadeia avançada",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "6d75391e24a85a29",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "#F##FIM#",
+      "#L####A#",
+      "BARRO#P#",
+      "#U#U#SAL",
+      "#TIMAO#A",
+      "#A#O#N#N",
+      "###R#H#C",
+      "####ROTA"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        7
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "FIM",
+        "display": "Fim",
+        "rarity": 1,
+        "clue": "Término ou conclusão de algo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "BARRO",
+        "display": "Barro",
+        "rarity": 1,
+        "clue": "Mistura moldável de argila e água",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 5,
+        "length": 3,
+        "answer": "SAL",
+        "display": "Sal",
+        "rarity": 1,
+        "clue": "Tempero branco retirado do mar ou de minas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 5,
+        "answer": "TIMAO",
+        "display": "Timão",
+        "rarity": 2,
+        "clue": "Roda usada para governar o leme de um navio",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 7,
+        "col": 4,
+        "length": 4,
+        "answer": "ROTA",
+        "display": "Rota",
+        "rarity": 1,
+        "clue": "Caminho traçado para viagem ou navegação",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 6,
+        "answer": "FLAUTA",
+        "display": "Flauta",
+        "rarity": 1,
+        "clue": "Produz som doce pela passagem do ar",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 3,
+        "length": 5,
+        "answer": "RUMOR",
+        "display": "Rumor",
+        "rarity": 2,
+        "clue": "Boato ou ruído baixo contínuo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 5,
+        "length": 5,
+        "answer": "SONHO",
+        "display": "Sonho",
+        "rarity": 1,
+        "clue": "Filme particular da madrugada",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 7,
+        "length": 5,
+        "answer": "LANCA",
+        "display": "Lança",
+        "rarity": 2,
+        "clue": "Arma antiga de haste longa e ponta afiada",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.5,
+      "avg_rarity": 1.3,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
