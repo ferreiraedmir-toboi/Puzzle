@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-17T06:16:36-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 4,
+    "effective_week": 4,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.1576,
+    "label": "Semana 4 • Nível 2",
+    "sudoku_clues": 34,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.64,
+    "crossword_rarity_weights": [
+      0.82,
+      0.18,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.8,
+      0.186,
+      0.014
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "7793a7b7232441e5",
+    "clues": 34,
+    "target_clues": 34,
+    "grid": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        8,
+        0,
+        5,
+        0
+      ],
+      [
+        3,
+        5,
+        0,
+        0,
+        1,
+        7,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        1
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        5,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        7,
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        4,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        7,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        8,
+        2,
+        3,
+        0,
+        5,
+        4,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        9,
+        1,
+        6,
+        2,
+        8,
+        3,
+        5,
+        4
+      ],
+      [
+        3,
+        5,
+        4,
+        9,
+        1,
+        7,
+        8,
+        6,
+        2
+      ],
+      [
+        8,
+        6,
+        2,
+        5,
+        4,
+        3,
+        7,
+        9,
+        1
+      ],
+      [
+        1,
+        8,
+        6,
+        3,
+        5,
+        2,
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        7,
+        9,
+        8,
+        6,
+        1,
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        5,
+        7,
+        9,
+        4,
+        1,
+        8,
+        6
+      ],
+      [
+        5,
+        4,
+        7,
+        1,
+        8,
+        9,
+        6,
+        2,
+        3
+      ],
+      [
+        6,
+        2,
+        3,
+        4,
+        7,
+        5,
+        9,
+        1,
+        8
+      ],
+      [
+        9,
+        1,
+        8,
+        2,
+        3,
+        6,
+        5,
+        4,
+        7
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "5d122c8566aaa907",
+    "rows": 8,
+    "cols": 7,
+    "grid": [
+      "#C#####",
+      "NOITE##",
+      "#R#A##L",
+      "GUARANA",
+      "#J#D##G",
+      "PAPEL#O",
+      "A###A#A",
+      "O#CERA#"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "NOITE",
+        "display": "Noite",
+        "rarity": 1,
+        "clue": "Período entre o pôr e o nascer do sol",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "GUARANA",
+        "display": "Guaraná",
+        "rarity": 1,
+        "clue": "Vigor vermelho vindo da floresta",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 0,
+        "length": 5,
+        "answer": "PAPEL",
+        "display": "Papel",
+        "rarity": 1,
+        "clue": "Serve para escrever, desenhar ou dobrar",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 8,
+        "row": 7,
+        "col": 2,
+        "length": 4,
+        "answer": "CERA",
+        "display": "Cera",
+        "rarity": 2,
+        "clue": "Substância produzida por abelhas para favos",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 6,
+        "answer": "CORUJA",
+        "display": "Coruja",
+        "rarity": 1,
+        "clue": "Símbolo tradicional da sabedoria",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 3,
+        "length": 5,
+        "answer": "TARDE",
+        "display": "Tarde",
+        "rarity": 1,
+        "clue": "Parte do dia entre o meio-dia e a noite",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 6,
+        "length": 5,
+        "answer": "LAGOA",
+        "display": "Lagoa",
+        "rarity": 1,
+        "clue": "Corpo de água menor que um lago",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 0,
+        "length": 3,
+        "answer": "PAO",
+        "display": "Pão",
+        "rarity": 1,
+        "clue": "Alimento assado feito de farinha e água",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 4,
+        "length": 3,
+        "answer": "LAR",
+        "display": "Lar",
+        "rarity": 1,
+        "clue": "Casa onde se vive com afeto",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 9,
+      "across_count": 4,
+      "down_count": 5,
+      "avg_word_length": 4.78,
+      "avg_rarity": 1.11,
+      "indirect_clue_ratio": 0.11
+    }
+  }
+}
