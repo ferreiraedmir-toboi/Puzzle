@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-19T06:01:45-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 4,
+    "effective_week": 4,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.1576,
+    "label": "Semana 4 • Nível 2",
+    "sudoku_clues": 34,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.64,
+    "crossword_rarity_weights": [
+      0.82,
+      0.18,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.8,
+      0.186,
+      0.014
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "6f6940875a7eca91",
+    "clues": 34,
+    "target_clues": 34,
+    "grid": [
+      [
+        2,
+        8,
+        7,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        3,
+        9,
+        0,
+        0,
+        1,
+        0,
+        8,
+        7,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        9,
+        6,
+        3
+      ],
+      [
+        6,
+        0,
+        8,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        1,
+        0,
+        0,
+        3,
+        0,
+        6
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        6,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        0,
+        8
+      ],
+      [
+        8,
+        6,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "solution": [
+      [
+        2,
+        8,
+        7,
+        6,
+        9,
+        3,
+        1,
+        4,
+        5
+      ],
+      [
+        3,
+        9,
+        6,
+        4,
+        1,
+        5,
+        8,
+        7,
+        2
+      ],
+      [
+        5,
+        1,
+        4,
+        7,
+        8,
+        2,
+        9,
+        6,
+        3
+      ],
+      [
+        6,
+        3,
+        8,
+        9,
+        5,
+        4,
+        2,
+        1,
+        7
+      ],
+      [
+        4,
+        5,
+        9,
+        1,
+        2,
+        7,
+        3,
+        8,
+        6
+      ],
+      [
+        7,
+        2,
+        1,
+        8,
+        3,
+        6,
+        5,
+        9,
+        4
+      ],
+      [
+        1,
+        7,
+        5,
+        2,
+        6,
+        8,
+        4,
+        3,
+        9
+      ],
+      [
+        9,
+        4,
+        3,
+        5,
+        7,
+        1,
+        6,
+        2,
+        8
+      ],
+      [
+        8,
+        6,
+        2,
+        3,
+        4,
+        9,
+        7,
+        5,
+        1
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "naked_pair"
+    ],
+    "max_technique": "naked_pair",
+    "max_technique_label": "Par descoberto (Naked Pair)",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "2115f59557b5c6ba",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "ARCO#GAS",
+      "#E##P##I",
+      "#D##O##N",
+      "#ENERGIA",
+      "####T##L",
+      "#CAVALO#",
+      "#H###U##",
+      "PACOCA##"
+    ],
+    "numbers": [
+      [
+        1,
+        2,
+        0,
+        0,
+        0,
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "ARCO",
+        "display": "Arco",
+        "rarity": 1,
+        "clue": "Curva geométrica, arma de flechas ou haste de violino",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 3,
+        "answer": "GAS",
+        "display": "Gás",
+        "rarity": 1,
+        "clue": "Expande-se até preencher o recipiente",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 1,
+        "length": 7,
+        "answer": "ENERGIA",
+        "display": "Energia",
+        "rarity": 1,
+        "clue": "Capacidade de realizar trabalho ou produzir calor",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 1,
+        "length": 6,
+        "answer": "CAVALO",
+        "display": "Cavalo",
+        "rarity": 1,
+        "clue": "Mamífero quadrúpede usado em montaria",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 7,
+        "col": 0,
+        "length": 6,
+        "answer": "PACOCA",
+        "display": "Paçoca",
+        "rarity": 1,
+        "clue": "Doce típico brasileiro feito de amendoim moído",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "REDE",
+        "display": "Rede",
+        "rarity": 1,
+        "clue": "Malha entrelaçada para pesca ou descanso",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 7,
+        "length": 5,
+        "answer": "SINAL",
+        "display": "Sinal",
+        "rarity": 1,
+        "clue": "Marca que transmite uma mensagem",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 5,
+        "answer": "PORTA",
+        "display": "Porta",
+        "rarity": 1,
+        "clue": "Tem maçaneta e dobradiças",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 1,
+        "length": 3,
+        "answer": "CHA",
+        "display": "Chá",
+        "rarity": 1,
+        "clue": "Tradição servida quente às cinco da tarde",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 8,
+        "row": 5,
+        "col": 5,
+        "length": 3,
+        "answer": "LUA",
+        "display": "Lua",
+        "rarity": 1,
+        "clue": "Satélite natural da Terra",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.6,
+      "avg_rarity": 1.0,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
