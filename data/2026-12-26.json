@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-20T06:03:20-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 4,
+    "effective_week": 4,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.1576,
+    "label": "Semana 4 • Nível 2",
+    "sudoku_clues": 34,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.64,
+    "crossword_rarity_weights": [
+      0.82,
+      0.18,
+      0.0
+    ],
+    "crossword_clue_weights": [
+      0.8,
+      0.186,
+      0.014
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "a1f88503d6051dcf",
+    "clues": 34,
+    "target_clues": 34,
+    "grid": [
+      [
+        0,
+        0,
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        8,
+        6,
+        1,
+        0
+      ],
+      [
+        1,
+        5,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        8,
+        9,
+        7
+      ],
+      [
+        9,
+        7,
+        0,
+        2,
+        0,
+        4,
+        0,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        3,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        3
+      ],
+      [
+        0,
+        3,
+        9,
+        8,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        9,
+        0,
+        4,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        4,
+        2,
+        5,
+        6,
+        1,
+        7,
+        3,
+        9
+      ],
+      [
+        3,
+        9,
+        7,
+        4,
+        2,
+        8,
+        6,
+        1,
+        5
+      ],
+      [
+        1,
+        5,
+        6,
+        9,
+        7,
+        3,
+        2,
+        8,
+        4
+      ],
+      [
+        4,
+        2,
+        1,
+        6,
+        3,
+        5,
+        8,
+        9,
+        7
+      ],
+      [
+        9,
+        7,
+        8,
+        2,
+        1,
+        4,
+        3,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        3,
+        7,
+        8,
+        9,
+        1,
+        4,
+        2
+      ],
+      [
+        7,
+        8,
+        4,
+        1,
+        5,
+        2,
+        9,
+        6,
+        3
+      ],
+      [
+        6,
+        3,
+        9,
+        8,
+        4,
+        7,
+        5,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        5,
+        3,
+        9,
+        6,
+        4,
+        7,
+        8
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "92a0b3d50c705c85",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "VELA####",
+      "A#I#####",
+      "LEME#F##",
+      "E#A##L##",
+      "#FORCA#L",
+      "#L###U#A",
+      "VOZ##T#G",
+      "#R#CRAVO"
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "VELA",
+        "display": "Vela",
+        "rarity": 1,
+        "clue": "Cilindro de cera com pavio ou pano de barco",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "LEME",
+        "display": "Leme",
+        "rarity": 2,
+        "clue": "Peça usada para dirigir embarcações",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 4,
+        "col": 1,
+        "length": 5,
+        "answer": "FORCA",
+        "display": "Força",
+        "rarity": 1,
+        "clue": "Em física, produto da massa pela aceleração",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "VOZ",
+        "display": "Voz",
+        "rarity": 1,
+        "clue": "Som produzido pelas pregas vocais",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 7,
+        "col": 3,
+        "length": 5,
+        "answer": "CRAVO",
+        "display": "Cravo",
+        "rarity": 2,
+        "clue": "Especiaria aromática ou flor perfumada",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "VALE",
+        "display": "Vale",
+        "rarity": 1,
+        "clue": "Depressão entre montanhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "LIMAO",
+        "display": "Limão",
+        "rarity": 1,
+        "clue": "Fruta cítrica azeda usada em sucos e temperos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 5,
+        "length": 6,
+        "answer": "FLAUTA",
+        "display": "Flauta",
+        "rarity": 1,
+        "clue": "Instrumento musical de sopro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "FLOR",
+        "display": "Flor",
+        "rarity": 1,
+        "clue": "Parte colorida e perfumada das plantas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 7,
+        "length": 4,
+        "answer": "LAGO",
+        "display": "Lago",
+        "rarity": 1,
+        "clue": "Grande massa de água cercada por terra",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.4,
+      "avg_rarity": 1.2,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
