@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-22T06:14:48-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 5,
+    "effective_week": 5,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2155,
+    "label": "Semana 5 • Nível 2",
+    "sudoku_clues": 33,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.69,
+    "crossword_rarity_weights": [
+      0.802,
+      0.191,
+      0.007
+    ],
+    "crossword_clue_weights": [
+      0.766,
+      0.2,
+      0.034
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "74b62930cfb2eb5d",
+    "clues": 33,
+    "target_clues": 33,
+    "grid": [
+      [
+        0,
+        0,
+        5,
+        3,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        8,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        5,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        3,
+        9,
+        0,
+        1
+      ],
+      [
+        0,
+        7,
+        2,
+        0,
+        8,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        0,
+        4,
+        0,
+        2,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        5,
+        6
+      ]
+    ],
+    "solution": [
+      [
+        4,
+        2,
+        5,
+        3,
+        9,
+        7,
+        1,
+        6,
+        8
+      ],
+      [
+        7,
+        9,
+        3,
+        1,
+        6,
+        8,
+        5,
+        2,
+        4
+      ],
+      [
+        8,
+        6,
+        1,
+        5,
+        2,
+        4,
+        3,
+        9,
+        7
+      ],
+      [
+        1,
+        8,
+        9,
+        6,
+        4,
+        5,
+        2,
+        7,
+        3
+      ],
+      [
+        5,
+        4,
+        6,
+        2,
+        7,
+        3,
+        9,
+        8,
+        1
+      ],
+      [
+        3,
+        7,
+        2,
+        9,
+        8,
+        1,
+        6,
+        4,
+        5
+      ],
+      [
+        6,
+        5,
+        8,
+        4,
+        3,
+        2,
+        7,
+        1,
+        9
+      ],
+      [
+        9,
+        1,
+        7,
+        8,
+        5,
+        6,
+        4,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        4,
+        7,
+        1,
+        9,
+        8,
+        5,
+        6
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "afacb15756e1cc74",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "E#LAPIS#",
+      "C##S##E#",
+      "ONCA#ARO",
+      "##A#F#R#",
+      "#ANCORA#",
+      "##E#R###",
+      "##T#R###",
+      "#LAGOA##"
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        2,
+        3,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        6,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "LAPIS",
+        "display": "Lápis",
+        "rarity": 1,
+        "clue": "Instrumento de escrita com grafite",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "ONCA",
+        "display": "Onça",
+        "rarity": 1,
+        "clue": "Maior felino das Américas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 5,
+        "length": 3,
+        "answer": "ARO",
+        "display": "Aro",
+        "rarity": 2,
+        "clue": "Círculo metálico de roda ou cesta",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "length": 6,
+        "answer": "ANCORA",
+        "display": "Âncora",
+        "rarity": 2,
+        "clue": "Peça pesada que prende o navio ao fundo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 10,
+        "row": 7,
+        "col": 1,
+        "length": 5,
+        "answer": "LAGOA",
+        "display": "Lagoa",
+        "rarity": 1,
+        "clue": "Corpo de água menor que um lago",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "ECO",
+        "display": "Eco",
+        "rarity": 2,
+        "clue": "Repetição do som refletido",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 3,
+        "answer": "ASA",
+        "display": "Asa",
+        "rarity": 1,
+        "clue": "Membro usado para voar",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 5,
+        "answer": "SERRA",
+        "display": "Serra",
+        "rarity": 1,
+        "clue": "Cadeia de montanhas ou ferramenta dentada",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 2,
+        "length": 6,
+        "answer": "CANETA",
+        "display": "Caneta",
+        "rarity": 1,
+        "clue": "Esferográfica ou tinteiro",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 4,
+        "length": 5,
+        "answer": "FORRO",
+        "display": "Forró",
+        "rarity": 1,
+        "clue": "Ritmo e dança tradicional do Nordeste brasileiro",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.5,
+      "avg_rarity": 1.3,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
