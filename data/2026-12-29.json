@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-23T06:16:07-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 5,
+    "effective_week": 5,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2155,
+    "label": "Semana 5 • Nível 2",
+    "sudoku_clues": 33,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.69,
+    "crossword_rarity_weights": [
+      0.802,
+      0.191,
+      0.007
+    ],
+    "crossword_clue_weights": [
+      0.766,
+      0.2,
+      0.034
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "2402dbe3d8461ab0",
+    "clues": 33,
+    "target_clues": 33,
+    "grid": [
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        9,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        3,
+        0,
+        4,
+        8,
+        6,
+        7,
+        5,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        2,
+        9,
+        0
+      ],
+      [
+        5,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        2,
+        9,
+        3,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        3,
+        7,
+        5,
+        2,
+        6,
+        9,
+        0,
+        4
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        8,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        5,
+        2,
+        4,
+        3,
+        1,
+        7,
+        8,
+        6
+      ],
+      [
+        6,
+        7,
+        8,
+        2,
+        9,
+        5,
+        1,
+        4,
+        3
+      ],
+      [
+        3,
+        1,
+        4,
+        8,
+        6,
+        7,
+        5,
+        2,
+        9
+      ],
+      [
+        7,
+        4,
+        3,
+        6,
+        5,
+        8,
+        2,
+        9,
+        1
+      ],
+      [
+        5,
+        8,
+        6,
+        9,
+        1,
+        2,
+        4,
+        3,
+        7
+      ],
+      [
+        1,
+        2,
+        9,
+        3,
+        7,
+        4,
+        8,
+        6,
+        5
+      ],
+      [
+        8,
+        3,
+        7,
+        5,
+        2,
+        6,
+        9,
+        1,
+        4
+      ],
+      [
+        4,
+        9,
+        1,
+        7,
+        8,
+        3,
+        6,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        5,
+        1,
+        4,
+        9,
+        3,
+        7,
+        8
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair",
+      "naked_pair"
+    ],
+    "max_technique": "naked_pair",
+    "max_technique_label": "Par descoberto (Naked Pair)",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "25514b12868d31e5",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "ARCO##M#",
+      "R#H#D#I#",
+      "ASA#A#T#",
+      "R#VENTO#",
+      "A#E#C###",
+      "###SABIA",
+      "#######C",
+      "###FORRO"
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "ARCO",
+        "display": "Arco",
+        "rarity": 1,
+        "clue": "Curva geométrica, arma de flechas ou haste de violino",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "ASA",
+        "display": "Asa",
+        "rarity": 1,
+        "clue": "Membro usado para voar",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 2,
+        "length": 5,
+        "answer": "VENTO",
+        "display": "Vento",
+        "rarity": 1,
+        "clue": "Ar em movimento na atmosfera",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 3,
+        "length": 5,
+        "answer": "SABIA",
+        "display": "Sabiá",
+        "rarity": 1,
+        "clue": "Pássaro brasileiro famoso pelo canto melodioso",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 7,
+        "col": 3,
+        "length": 5,
+        "answer": "FORRO",
+        "display": "Forró",
+        "rarity": 1,
+        "clue": "Animado por sanfona, zabumba e triângulo",
+        "clue_style": "moderada"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 5,
+        "answer": "ARARA",
+        "display": "Arara",
+        "rarity": 1,
+        "clue": "Ave tropical de plumagem vibrante",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "CHAVE",
+        "display": "Chave",
+        "rarity": 1,
+        "clue": "Objeto metálico que abre fechaduras",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "MITO",
+        "display": "Mito",
+        "rarity": 2,
+        "clue": "Narrativa tradicional de deuses e heróis",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 4,
+        "length": 5,
+        "answer": "DANCA",
+        "display": "Dança",
+        "rarity": 1,
+        "clue": "Arte de movimentar o corpo com ritmo",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 5,
+        "col": 7,
+        "length": 3,
+        "answer": "ACO",
+        "display": "Aço",
+        "rarity": 2,
+        "clue": "Liga metálica de ferro e carbono",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.4,
+      "avg_rarity": 1.2,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
