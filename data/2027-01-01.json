@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2026-12-26T06:06:07-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 5,
+    "effective_week": 5,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2155,
+    "label": "Semana 5 • Nível 2",
+    "sudoku_clues": 33,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.69,
+    "crossword_rarity_weights": [
+      0.802,
+      0.191,
+      0.007
+    ],
+    "crossword_clue_weights": [
+      0.766,
+      0.2,
+      0.034
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "b737a361459bdbe6",
+    "clues": 33,
+    "target_clues": 33,
+    "grid": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        6,
+        0,
+        3,
+        4,
+        0
+      ],
+      [
+        7,
+        2,
+        6,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        5,
+        0,
+        8,
+        9,
+        7,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        8,
+        5,
+        2,
+        0,
+        7
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        6,
+        7,
+        4
+      ],
+      [
+        0,
+        7,
+        4,
+        0,
+        5,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        4,
+        1,
+        5,
+        9,
+        8,
+        7,
+        2,
+        6
+      ],
+      [
+        8,
+        5,
+        9,
+        2,
+        6,
+        7,
+        3,
+        4,
+        1
+      ],
+      [
+        7,
+        2,
+        6,
+        4,
+        1,
+        3,
+        8,
+        5,
+        9
+      ],
+      [
+        5,
+        1,
+        8,
+        9,
+        7,
+        2,
+        4,
+        6,
+        3
+      ],
+      [
+        2,
+        9,
+        7,
+        6,
+        3,
+        4,
+        5,
+        1,
+        8
+      ],
+      [
+        4,
+        6,
+        3,
+        1,
+        8,
+        5,
+        2,
+        9,
+        7
+      ],
+      [
+        1,
+        3,
+        5,
+        8,
+        2,
+        9,
+        6,
+        7,
+        4
+      ],
+      [
+        6,
+        7,
+        4,
+        3,
+        5,
+        1,
+        9,
+        8,
+        2
+      ],
+      [
+        9,
+        8,
+        2,
+        7,
+        4,
+        6,
+        1,
+        3,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "a5f4b9093155abca",
+    "rows": 8,
+    "cols": 7,
+    "grid": [
+      "C#LIVRO",
+      "H#U####",
+      "ABACAXI",
+      "#A#H###",
+      "FLAUTA#",
+      "#E#V#R#",
+      "LIRA#C#",
+      "#A##COR"
+    ],
+    "numbers": [
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "LIVRO",
+        "display": "Livro",
+        "rarity": 1,
+        "clue": "Obra impressa ou digital com páginas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 2,
+        "col": 0,
+        "length": 7,
+        "answer": "ABACAXI",
+        "display": "Abacaxi",
+        "rarity": 1,
+        "clue": "Fruta tropical com coroa de folhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 0,
+        "length": 6,
+        "answer": "FLAUTA",
+        "display": "Flauta",
+        "rarity": 1,
+        "clue": "Instrumento musical de sopro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "LIRA",
+        "display": "Lira",
+        "rarity": 3,
+        "clue": "Antigo instrumento musical de cordas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 7,
+        "col": 4,
+        "length": 3,
+        "answer": "COR",
+        "display": "Cor",
+        "rarity": 1,
+        "clue": "Impressão visual produzida pela luz",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "CHA",
+        "display": "Chá",
+        "rarity": 1,
+        "clue": "Bebida feita por infusão de folhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "LUA",
+        "display": "Lua",
+        "rarity": 1,
+        "clue": "Satélite natural da Terra",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 1,
+        "length": 6,
+        "answer": "BALEIA",
+        "display": "Baleia",
+        "rarity": 1,
+        "clue": "Maior mamífero marinho do planeta",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 3,
+        "length": 5,
+        "answer": "CHUVA",
+        "display": "Chuva",
+        "rarity": 1,
+        "clue": "Refresca o solo e alimenta rios",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 7,
+        "row": 4,
+        "col": 5,
+        "length": 4,
+        "answer": "ARCO",
+        "display": "Arco",
+        "rarity": 1,
+        "clue": "Curva geométrica, arma de flechas ou haste de violino",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.6,
+      "avg_rarity": 1.2,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
