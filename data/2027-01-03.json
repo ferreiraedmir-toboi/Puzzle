@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-03",
+  "generated_at": "2026-12-28T06:33:10-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 6,
+    "effective_week": 6,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2763,
+    "label": "Semana 6 • Nível 2",
+    "sudoku_clues": 31,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.74,
+    "crossword_rarity_weights": [
+      0.775,
+      0.202,
+      0.023
+    ],
+    "crossword_clue_weights": [
+      0.73,
+      0.214,
+      0.056
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "b41fc756c1c0c385",
+    "clues": 31,
+    "target_clues": 31,
+    "grid": [
+      [
+        0,
+        0,
+        3,
+        0,
+        9,
+        0,
+        7,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        6,
+        8,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        9,
+        0
+      ],
+      [
+        3,
+        7,
+        1,
+        0,
+        4,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        9,
+        4,
+        8
+      ],
+      [
+        0,
+        9,
+        0,
+        1,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        4,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        8,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        1,
+        3,
+        5,
+        9,
+        4,
+        7,
+        2,
+        6
+      ],
+      [
+        5,
+        4,
+        9,
+        7,
+        2,
+        6,
+        8,
+        3,
+        1
+      ],
+      [
+        7,
+        6,
+        2,
+        8,
+        3,
+        1,
+        5,
+        9,
+        4
+      ],
+      [
+        3,
+        7,
+        1,
+        9,
+        4,
+        8,
+        2,
+        6,
+        5
+      ],
+      [
+        9,
+        8,
+        4,
+        2,
+        6,
+        5,
+        3,
+        1,
+        7
+      ],
+      [
+        2,
+        5,
+        6,
+        3,
+        1,
+        7,
+        9,
+        4,
+        8
+      ],
+      [
+        6,
+        9,
+        5,
+        1,
+        7,
+        2,
+        4,
+        8,
+        3
+      ],
+      [
+        1,
+        2,
+        7,
+        4,
+        8,
+        3,
+        6,
+        5,
+        9
+      ],
+      [
+        4,
+        3,
+        8,
+        6,
+        5,
+        9,
+        1,
+        7,
+        2
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "6504a25337fdd29d",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "#####ECO",
+      "####F#A#",
+      "ASTRO#M#",
+      "##I#RAIZ",
+      "S#N#R#S#",
+      "E#TROVAO",
+      "DIA##O##",
+      "E####Z##"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 5,
+        "length": 3,
+        "answer": "ECO",
+        "display": "Eco",
+        "rarity": 2,
+        "clue": "Resposta das montanhas ao grito",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ASTRO",
+        "display": "Astro",
+        "rarity": 2,
+        "clue": "Corpo celeste como estrela ou planeta",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "RAIZ",
+        "display": "Raiz",
+        "rarity": 1,
+        "clue": "Parte da planta que a fixa e absorve nutrientes",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 5,
+        "col": 2,
+        "length": 6,
+        "answer": "TROVAO",
+        "display": "Trovão",
+        "rarity": 1,
+        "clue": "Estrondo causado pelo aquecimento súbito do ar no raio",
+        "clue_style": "direta"
+      },
+      {
+        "number": 10,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "DIA",
+        "display": "Dia",
+        "rarity": 1,
+        "clue": "Período de vinte e quatro horas",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 6,
+        "length": 6,
+        "answer": "CAMISA",
+        "display": "Camisa",
+        "rarity": 1,
+        "clue": "Peça de roupa com mangas e botões",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 4,
+        "length": 5,
+        "answer": "FORRO",
+        "display": "Forró",
+        "rarity": 1,
+        "clue": "Ritmo e dança tradicional do Nordeste brasileiro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 2,
+        "length": 5,
+        "answer": "TINTA",
+        "display": "Tinta",
+        "rarity": 1,
+        "clue": "Substância colorida usada para pintar ou escrever",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "SEDE",
+        "display": "Sede",
+        "rarity": 1,
+        "clue": "Vontade de beber água ou local principal",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 5,
+        "col": 5,
+        "length": 3,
+        "answer": "VOZ",
+        "display": "Voz",
+        "rarity": 1,
+        "clue": "Som produzido pelas pregas vocais",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.4,
+      "avg_rarity": 1.2,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
