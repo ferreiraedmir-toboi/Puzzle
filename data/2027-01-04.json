@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-04",
+  "generated_at": "2026-12-29T06:20:03-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 6,
+    "effective_week": 6,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2763,
+    "label": "Semana 6 • Nível 2",
+    "sudoku_clues": 31,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.74,
+    "crossword_rarity_weights": [
+      0.775,
+      0.202,
+      0.023
+    ],
+    "crossword_clue_weights": [
+      0.73,
+      0.214,
+      0.056
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "53fc577aa1d9f1ae",
+    "clues": 31,
+    "target_clues": 31,
+    "grid": [
+      [
+        0,
+        5,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        9,
+        7,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        3,
+        0,
+        5,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        2,
+        7,
+        1,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        5,
+        2,
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        5,
+        0,
+        0,
+        7,
+        3,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        3,
+        5,
+        6,
+        4,
+        1,
+        2,
+        9,
+        8,
+        7
+      ],
+      [
+        2,
+        1,
+        4,
+        7,
+        9,
+        8,
+        5,
+        3,
+        6
+      ],
+      [
+        8,
+        9,
+        7,
+        6,
+        5,
+        3,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        7,
+        2,
+        8,
+        6,
+        9,
+        4,
+        5,
+        3
+      ],
+      [
+        9,
+        6,
+        8,
+        3,
+        4,
+        5,
+        7,
+        1,
+        2
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        7,
+        1,
+        6,
+        9,
+        8
+      ],
+      [
+        6,
+        3,
+        9,
+        5,
+        2,
+        4,
+        8,
+        7,
+        1
+      ],
+      [
+        7,
+        8,
+        1,
+        9,
+        3,
+        6,
+        2,
+        4,
+        5
+      ],
+      [
+        4,
+        2,
+        5,
+        1,
+        8,
+        7,
+        3,
+        6,
+        9
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "ef75e44352cc5dd1",
+    "rows": 7,
+    "cols": 8,
+    "grid": [
+      "####B##P",
+      "##A#ROTA",
+      "#ONCA##O",
+      "##C#S#M#",
+      "CRONICA#",
+      "E#R#L#P#",
+      "UVA##MAR"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 4,
+        "row": 1,
+        "col": 4,
+        "length": 4,
+        "answer": "ROTA",
+        "display": "Rota",
+        "rarity": 1,
+        "clue": "Caminho traçado para viagem ou navegação",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 1,
+        "length": 4,
+        "answer": "ONCA",
+        "display": "Onça",
+        "rarity": 1,
+        "clue": "Maior felino das Américas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 4,
+        "col": 0,
+        "length": 7,
+        "answer": "CRONICA",
+        "display": "Crônica",
+        "rarity": 2,
+        "clue": "Gênero consagrado por Rubem Braga e Verissimo",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 8,
+        "row": 6,
+        "col": 0,
+        "length": 3,
+        "answer": "UVA",
+        "display": "Uva",
+        "rarity": 1,
+        "clue": "Fruta pequena que cresce em cachos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 6,
+        "col": 5,
+        "length": 3,
+        "answer": "MAR",
+        "display": "Mar",
+        "rarity": 1,
+        "clue": "Grande extensão de água salgada",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 4,
+        "length": 6,
+        "answer": "BRASIL",
+        "display": "Brasil",
+        "rarity": 1,
+        "clue": "Maior país da América do Sul",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 7,
+        "length": 3,
+        "answer": "PAO",
+        "display": "Pão",
+        "rarity": 1,
+        "clue": "Alimento assado feito de farinha e água",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 2,
+        "length": 6,
+        "answer": "ANCORA",
+        "display": "Âncora",
+        "rarity": 2,
+        "clue": "Símbolo de estabilidade e firmeza",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 6,
+        "length": 4,
+        "answer": "MAPA",
+        "display": "Mapa",
+        "rarity": 1,
+        "clue": "Representação gráfica de um território",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "CEU",
+        "display": "Céu",
+        "rarity": 1,
+        "clue": "Espaço azul visto acima de nós",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.3,
+      "avg_rarity": 1.2,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
