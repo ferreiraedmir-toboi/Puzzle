@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-05",
+  "generated_at": "2026-12-30T06:14:39-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 6,
+    "effective_week": 6,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2763,
+    "label": "Semana 6 • Nível 2",
+    "sudoku_clues": 31,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.74,
+    "crossword_rarity_weights": [
+      0.775,
+      0.202,
+      0.023
+    ],
+    "crossword_clue_weights": [
+      0.73,
+      0.214,
+      0.056
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "1f50fd7f023cc23f",
+    "clues": 31,
+    "target_clues": 31,
+    "grid": [
+      [
+        7,
+        0,
+        9,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        8,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        8,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        0,
+        9,
+        7,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        8,
+        0,
+        4,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        9,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        2,
+        0,
+        9
+      ]
+    ],
+    "solution": [
+      [
+        7,
+        2,
+        9,
+        4,
+        6,
+        5,
+        3,
+        8,
+        1
+      ],
+      [
+        1,
+        8,
+        3,
+        7,
+        2,
+        9,
+        5,
+        6,
+        4
+      ],
+      [
+        4,
+        6,
+        5,
+        1,
+        8,
+        3,
+        9,
+        2,
+        7
+      ],
+      [
+        2,
+        3,
+        1,
+        6,
+        9,
+        7,
+        4,
+        5,
+        8
+      ],
+      [
+        6,
+        9,
+        7,
+        8,
+        5,
+        4,
+        1,
+        3,
+        2
+      ],
+      [
+        8,
+        5,
+        4,
+        2,
+        3,
+        1,
+        7,
+        9,
+        6
+      ],
+      [
+        3,
+        4,
+        8,
+        9,
+        1,
+        2,
+        6,
+        7,
+        5
+      ],
+      [
+        9,
+        1,
+        2,
+        5,
+        7,
+        6,
+        8,
+        4,
+        3
+      ],
+      [
+        5,
+        7,
+        6,
+        3,
+        4,
+        8,
+        2,
+        1,
+        9
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "a1c211f3f318ee22",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "##P#CASA",
+      "##O#A#A#",
+      "LAR#SOL#",
+      "##T#C###",
+      "#CAVALO#",
+      "#A##T###",
+      "#I#LAGOA",
+      "#S######"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "CASA",
+        "display": "Casa",
+        "rarity": 1,
+        "clue": "Construção destinada à moradia",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "LAR",
+        "display": "Lar",
+        "rarity": 1,
+        "clue": "Casa onde se vive com afeto",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 4,
+        "length": 3,
+        "answer": "SOL",
+        "display": "Sol",
+        "rarity": 1,
+        "clue": "Estrela que ilumina e aquece a Terra",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 1,
+        "length": 6,
+        "answer": "CAVALO",
+        "display": "Cavalo",
+        "rarity": 1,
+        "clue": "Galope livre no campo ou no tabuleiro",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 7,
+        "row": 6,
+        "col": 3,
+        "length": 5,
+        "answer": "LAGOA",
+        "display": "Lagoa",
+        "rarity": 1,
+        "clue": "Corpo de água menor que um lago",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "PORTA",
+        "display": "Porta",
+        "rarity": 1,
+        "clue": "Tem maçaneta e dobradiças",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 7,
+        "answer": "CASCATA",
+        "display": "Cascata",
+        "rarity": 2,
+        "clue": "Queda de água em degraus rochosos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 6,
+        "length": 3,
+        "answer": "SAL",
+        "display": "Sal",
+        "rarity": 1,
+        "clue": "Tempero branco retirado do mar ou de minas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "CAIS",
+        "display": "Cais",
+        "rarity": 2,
+        "clue": "Construção onde barcos atracam",
+        "clue_style": "direta"
+      }
+    ],
+    "stats": {
+      "word_count": 9,
+      "across_count": 5,
+      "down_count": 4,
+      "avg_word_length": 4.44,
+      "avg_rarity": 1.22,
+      "indirect_clue_ratio": 0.11
+    }
+  }
+}
