@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-06",
+  "generated_at": "2026-12-31T13:37:35-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 6,
+    "effective_week": 6,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2763,
+    "label": "Semana 6 • Nível 2",
+    "sudoku_clues": 31,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.74,
+    "crossword_rarity_weights": [
+      0.775,
+      0.202,
+      0.023
+    ],
+    "crossword_clue_weights": [
+      0.73,
+      0.214,
+      0.056
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "5095d4b38eef8f84",
+    "clues": 31,
+    "target_clues": 31,
+    "grid": [
+      [
+        9,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        8,
+        0,
+        6,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        9,
+        0,
+        0,
+        5,
+        8,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        7,
+        0,
+        2,
+        0,
+        8
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        3,
+        0,
+        7,
+        4
+      ]
+    ],
+    "solution": [
+      [
+        9,
+        2,
+        6,
+        3,
+        4,
+        7,
+        1,
+        8,
+        5
+      ],
+      [
+        7,
+        3,
+        4,
+        5,
+        8,
+        1,
+        9,
+        6,
+        2
+      ],
+      [
+        1,
+        5,
+        8,
+        2,
+        6,
+        9,
+        7,
+        4,
+        3
+      ],
+      [
+        4,
+        9,
+        3,
+        7,
+        5,
+        8,
+        6,
+        2,
+        1
+      ],
+      [
+        6,
+        1,
+        2,
+        9,
+        3,
+        4,
+        8,
+        5,
+        7
+      ],
+      [
+        8,
+        7,
+        5,
+        1,
+        2,
+        6,
+        4,
+        3,
+        9
+      ],
+      [
+        3,
+        6,
+        9,
+        4,
+        7,
+        5,
+        2,
+        1,
+        8
+      ],
+      [
+        5,
+        4,
+        7,
+        8,
+        1,
+        2,
+        3,
+        9,
+        6
+      ],
+      [
+        2,
+        8,
+        1,
+        6,
+        9,
+        3,
+        5,
+        7,
+        4
+      ]
+    ],
+    "techniques": [
+      "hidden_single",
+      "pointing_pair",
+      "hidden_pair",
+      "advanced_chain"
+    ],
+    "max_technique": "advanced_chain",
+    "max_technique_label": "Cadeia avançada",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "fa35d3ac708517a6",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "#MOEDA##",
+      "M####B#P",
+      "ASA#PATO",
+      "R#N##C#E",
+      "#COROA#I",
+      "#E###X#R",
+      "#RECEITA",
+      "#A######"
+    ],
+    "numbers": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        5,
+        0,
+        6,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "MOEDA",
+        "display": "Moeda",
+        "rarity": 1,
+        "clue": "Peça metálica usada como dinheiro",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "ASA",
+        "display": "Asa",
+        "rarity": 1,
+        "clue": "Membro usado para voar",
+        "clue_style": "direta"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "length": 4,
+        "answer": "PATO",
+        "display": "Pato",
+        "rarity": 1,
+        "clue": "Ave aquática de bico achatado",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 5,
+        "answer": "COROA",
+        "display": "Coroa",
+        "rarity": 1,
+        "clue": "Adorno circular usado por reis e rainhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 9,
+        "row": 6,
+        "col": 1,
+        "length": 7,
+        "answer": "RECEITA",
+        "display": "Receita",
+        "rarity": 1,
+        "clue": "Instruções para preparar um prato ou prescrição médica",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 2,
+        "row": 0,
+        "col": 5,
+        "length": 7,
+        "answer": "ABACAXI",
+        "display": "Abacaxi",
+        "rarity": 1,
+        "clue": "Fruta tropical com coroa de folhas",
+        "clue_style": "direta"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "MAR",
+        "display": "Mar",
+        "rarity": 1,
+        "clue": "Grande extensão de água salgada",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 7,
+        "length": 6,
+        "answer": "POEIRA",
+        "display": "Poeira",
+        "rarity": 1,
+        "clue": "Partículas muito finas de terra no ar",
+        "clue_style": "direta"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 2,
+        "length": 3,
+        "answer": "ANO",
+        "display": "Ano",
+        "rarity": 1,
+        "clue": "Intervalo de doze meses",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "CERA",
+        "display": "Cera",
+        "rarity": 2,
+        "clue": "Usada em velas e polimento",
+        "clue_style": "moderada"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.7,
+      "avg_rarity": 1.1,
+      "indirect_clue_ratio": 0.0
+    }
+  }
+}
