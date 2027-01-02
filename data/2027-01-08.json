@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-08",
+  "generated_at": "2027-01-02T12:37:49-03:00",
+  "simulated_week": false,
+  "difficulty": {
+    "week": 6,
+    "effective_week": 6,
+    "capped": false,
+    "level": 2,
+    "max_level": 10,
+    "factor": 1.2763,
+    "label": "Semana 6 • Nível 2",
+    "sudoku_clues": 31,
+    "sudoku_min_technique": "pointing_pair",
+    "sudoku_min_technique_rank": 2,
+    "crossword_grid_size": 8,
+    "crossword_target_words": 10,
+    "crossword_target_avg_len": 4.74,
+    "crossword_rarity_weights": [
+      0.775,
+      0.202,
+      0.023
+    ],
+    "crossword_clue_weights": [
+      0.73,
+      0.214,
+      0.056
+    ],
+    "sudoku_min_technique_label": "Par apontador"
+  },
+  "sudoku": {
+    "hash": "e42fc9c2734a9690",
+    "clues": 31,
+    "target_clues": 31,
+    "grid": [
+      [
+        0,
+        5,
+        0,
+        3,
+        9,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        8,
+        9,
+        0,
+        3
+      ],
+      [
+        0,
+        9,
+        0,
+        6,
+        2,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        3,
+        9,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        7
+      ],
+      [
+        7,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        9,
+        6
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "solution": [
+      [
+        8,
+        5,
+        4,
+        3,
+        9,
+        6,
+        7,
+        2,
+        1
+      ],
+      [
+        1,
+        7,
+        2,
+        4,
+        8,
+        5,
+        6,
+        3,
+        9
+      ],
+      [
+        9,
+        6,
+        3,
+        2,
+        1,
+        7,
+        5,
+        4,
+        8
+      ],
+      [
+        2,
+        1,
+        6,
+        7,
+        4,
+        8,
+        9,
+        5,
+        3
+      ],
+      [
+        3,
+        9,
+        5,
+        6,
+        2,
+        1,
+        8,
+        7,
+        4
+      ],
+      [
+        4,
+        8,
+        7,
+        5,
+        3,
+        9,
+        1,
+        6,
+        2
+      ],
+      [
+        5,
+        3,
+        8,
+        9,
+        6,
+        2,
+        4,
+        1,
+        7
+      ],
+      [
+        7,
+        4,
+        1,
+        8,
+        5,
+        3,
+        2,
+        9,
+        6
+      ],
+      [
+        6,
+        2,
+        9,
+        1,
+        7,
+        4,
+        3,
+        8,
+        5
+      ]
+    ],
+    "techniques": [
+      "naked_single",
+      "hidden_single",
+      "pointing_pair"
+    ],
+    "max_technique": "pointing_pair",
+    "max_technique_label": "Par apontador",
+    "unique_solution_verified": true
+  },
+  "crossword": {
+    "hash": "90b47ffd657c2f1c",
+    "rows": 8,
+    "cols": 8,
+    "grid": [
+      "#######D",
+      "#LANCA#A",
+      "#A##O##D",
+      "#P#FREVO",
+      "FIM#O###",
+      "#S#SAUDE",
+      "#####V#C",
+      "##CAVALO"
+    ],
+    "numbers": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "across": [
+      {
+        "number": 2,
+        "row": 1,
+        "col": 1,
+        "length": 5,
+        "answer": "LANCA",
+        "display": "Lança",
+        "rarity": 2,
+        "clue": "Arma antiga de haste longa e ponta afiada",
+        "clue_style": "direta"
+      },
+      {
+        "number": 4,
+        "row": 3,
+        "col": 3,
+        "length": 5,
+        "answer": "FREVO",
+        "display": "Frevo",
+        "rarity": 2,
+        "clue": "Ritmo acelerado e dança de Pernambuco",
+        "clue_style": "direta"
+      },
+      {
+        "number": 5,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "FIM",
+        "display": "Fim",
+        "rarity": 1,
+        "clue": "Palavra que fecha filmes clássicos",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 6,
+        "row": 5,
+        "col": 3,
+        "length": 5,
+        "answer": "SAUDE",
+        "display": "Saúde",
+        "rarity": 1,
+        "clue": "Brinde tradicional ao levantar a taça",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 9,
+        "row": 7,
+        "col": 2,
+        "length": 6,
+        "answer": "CAVALO",
+        "display": "Cavalo",
+        "rarity": 1,
+        "clue": "Mamífero quadrúpede usado em montaria",
+        "clue_style": "direta"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 7,
+        "length": 4,
+        "answer": "DADO",
+        "display": "Dado",
+        "rarity": 1,
+        "clue": "Cubo numerado usado em jogos de sorte",
+        "clue_style": "direta"
+      },
+      {
+        "number": 2,
+        "row": 1,
+        "col": 1,
+        "length": 5,
+        "answer": "LAPIS",
+        "display": "Lápis",
+        "rarity": 1,
+        "clue": "Pode ser apagado com borracha",
+        "clue_style": "moderada"
+      },
+      {
+        "number": 3,
+        "row": 1,
+        "col": 4,
+        "length": 5,
+        "answer": "COROA",
+        "display": "Coroa",
+        "rarity": 1,
+        "clue": "Círculo dourado no alto da realeza",
+        "clue_style": "indireta"
+      },
+      {
+        "number": 7,
+        "row": 5,
+        "col": 5,
+        "length": 3,
+        "answer": "UVA",
+        "display": "Uva",
+        "rarity": 1,
+        "clue": "Fruta pequena que cresce em cachos",
+        "clue_style": "direta"
+      },
+      {
+        "number": 8,
+        "row": 5,
+        "col": 7,
+        "length": 3,
+        "answer": "ECO",
+        "display": "Eco",
+        "rarity": 2,
+        "clue": "Resposta das montanhas ao grito",
+        "clue_style": "moderada"
+      }
+    ],
+    "stats": {
+      "word_count": 10,
+      "across_count": 5,
+      "down_count": 5,
+      "avg_word_length": 4.4,
+      "avg_rarity": 1.3,
+      "indirect_clue_ratio": 0.1
+    }
+  }
+}

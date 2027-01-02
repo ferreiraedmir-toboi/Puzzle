@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:51:43-03:00",
+  "generated_at": "2027-01-02T12:37:49-03:00",
   "timezone": "America/Sao_Paulo",
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "start_date": "2026-11-29",
   "notify_time_brt": "06:30",
   "days_ahead": 7,
@@ -13,20 +13,6 @@
     "app_url": "https://ferreiraedmir-toboi.github.io/Puzzle/"
   },
   "upcoming": [
-    {
-      "date": "2027-01-01",
-      "file": "data/2027-01-01.json",
-      "week": 5,
-      "level": 2,
-      "label": "Semana 5 • Nível 2",
-      "factor": 1.2155,
-      "sudoku_clues": 33,
-      "sudoku_technique": "Par apontador",
-      "crossword_size": "8x7",
-      "crossword_words": 10,
-      "sudoku_hash": "b737a361459bdbe6",
-      "crossword_hash": "a5f4b9093155abca"
-    },
     {
       "date": "2027-01-02",
       "file": "data/2027-01-02.json",
@@ -110,9 +96,37 @@
       "crossword_words": 10,
       "sudoku_hash": "019158e5fdbf2439",
       "crossword_hash": "58ab548d6f16e91a"
+    },
+    {
+      "date": "2027-01-08",
+      "file": "data/2027-01-08.json",
+      "week": 6,
+      "level": 2,
+      "label": "Semana 6 • Nível 2",
+      "factor": 1.2763,
+      "sudoku_clues": 31,
+      "sudoku_technique": "Par apontador",
+      "crossword_size": "8x8",
+      "crossword_words": 10,
+      "sudoku_hash": "e42fc9c2734a9690",
+      "crossword_hash": "90b47ffd657c2f1c"
     }
   ],
   "history": [
+    {
+      "date": "2027-01-01",
+      "file": "data/2027-01-01.json",
+      "week": 5,
+      "level": 2,
+      "label": "Semana 5 • Nível 2",
+      "factor": 1.2155,
+      "sudoku_clues": 33,
+      "sudoku_technique": "Par apontador",
+      "crossword_size": "8x7",
+      "crossword_words": 10,
+      "sudoku_hash": "b737a361459bdbe6",
+      "crossword_hash": "a5f4b9093155abca"
+    },
     {
       "date": "2026-12-31",
       "file": "data/2026-12-31.json",
@@ -294,20 +308,6 @@
       "crossword_words": 8,
       "sudoku_hash": "0bb9527de7f8249e",
       "crossword_hash": "73e8d56a488d20b9"
-    },
-    {
-      "date": "2026-12-18",
-      "file": "data/2026-12-18.json",
-      "week": 3,
-      "level": 1,
-      "label": "Semana 3 • Nível 1",
-      "factor": 1.1025,
-      "sudoku_clues": 36,
-      "sudoku_technique": "Único oculto",
-      "crossword_size": "7x7",
-      "crossword_words": 8,
-      "sudoku_hash": "1bcc9714f681da32",
-      "crossword_hash": "c3e7cf4fd93309ea"
     }
   ]
 }
